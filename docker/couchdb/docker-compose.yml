@@ -1,0 +1,39 @@
+# ---------------------------------------------------------------------------
+# CouchDB for the BG3 Party Planner — unRAID friendly.
+#
+# On unRAID: install the "Docker Compose Manager" plugin, create a new stack,
+# paste this file in, then paste docker/couchdb/.env into the stack's .env.
+#
+# Anywhere else:  cd docker/couchdb && cp .env.example .env && docker compose up -d
+#
+# Paths use unRAID's /mnt/user/appdata convention. Change APPDATA below if your
+# share is somewhere else.
+# ---------------------------------------------------------------------------
+
+services:
+  couchdb:
+    image: couchdb:3.4
+    container_name: bg3-couchdb
+    restart: unless-stopped
+
+    environment:
+      # The first admin user. Changing these AFTER the first start has no
+      # effect — CouchDB only reads them while the data directory is empty.
+      COUCHDB_USER: ${COUCHDB_USER:-bg3admin}
+      COUCHDB_PASSWORD: ${COUCHDB_PASSWORD:?set COUCHDB_PASSWORD in .env}
+
+    ports:
+      - "${COUCHDB_PORT:-5984}:5984"
+
+    volumes:
+      # The database itself. Back this up (or just use npm run db:export).
+      - ${APPDATA:-/mnt/user/appdata}/bg3-couchdb/data:/opt/couchdb/data
+      # Drop-in config: local.d is merged over CouchDB's defaults at startup.
+      - ${APPDATA:-/mnt/user/appdata}/bg3-couchdb/config:/opt/couchdb/etc/local.d
+
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:5984/_up"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 20s

@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------------------
+# Optional: the whole thing on unRAID — CouchDB plus the built app behind nginx.
+#
+#   cd docker/full-stack
+#   cp ../couchdb/.env.example .env      # then edit the password
+#   docker compose up -d --build
+#
+# The app is served on http://<server>:8123 and talks to CouchDB through
+# nginx at /db, so CouchDB never needs CORS and needs no published port.
+# ---------------------------------------------------------------------------
+
+services:
+  couchdb:
+    image: couchdb:3.4
+    container_name: bg3-couchdb
+    restart: unless-stopped
+    environment:
+      COUCHDB_USER: ${COUCHDB_USER:-bg3admin}
+      COUCHDB_PASSWORD: ${COUCHDB_PASSWORD:?set COUCHDB_PASSWORD in .env}
+    volumes:
+      - ${APPDATA:-/mnt/user/appdata}/bg3-couchdb/data:/opt/couchdb/data
+      - ${APPDATA:-/mnt/user/appdata}/bg3-couchdb/config:/opt/couchdb/etc/local.d
+    # Publish 5984 only if you want Fauxton / the npm db:* scripts from another
+    # machine. The app itself does not need it.
+    ports:
+      - "${COUCHDB_PORT:-5984}:5984"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:5984/_up"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  app:
+    build:
+      context: ../..
+      dockerfile: docker/app/Dockerfile
+    container_name: bg3-party-planner
+    restart: unless-stopped
+    depends_on:
+      - couchdb
+    ports:
+      - "${APP_PORT:-8123}:80"

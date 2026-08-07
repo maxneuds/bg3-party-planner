@@ -1,0 +1,474 @@
+{
+  "name": "Warlock",
+  "hitDie": 8,
+  "savingThrows": [
+    "WIS",
+    "CHA"
+  ],
+  "armourProficiencies": [
+    "Light armour"
+  ],
+  "weaponProficiencies": [
+    "Simple weapons"
+  ],
+  "spellcasting": "CHA",
+  "subclassLevel": 1,
+  "subclasses": [
+    "The Fiend",
+    "The Great Old One",
+    "The Archfey",
+    "Hexblade"
+  ],
+  "levels": {
+    "1": [
+      "Pact Magic (CHA)",
+      "Patron spells",
+      "2 cantrips"
+    ],
+    "2": [
+      "Eldritch Invocations"
+    ],
+    "3": [
+      "Pact Boon",
+      "2nd-level slots"
+    ],
+    "4": [
+      "FEAT",
+      "New cantrip"
+    ],
+    "5": [
+      "New invocation",
+      "Deepened Pact",
+      "3rd-level slots"
+    ],
+    "6": [],
+    "7": [
+      "New invocation",
+      "4th-level slots"
+    ],
+    "8": [
+      "FEAT"
+    ],
+    "9": [
+      "New invocation",
+      "5th-level slots"
+    ],
+    "10": [
+      "New cantrip"
+    ],
+    "11": [
+      "Mystic Arcanum (6th-level spell)"
+    ],
+    "12": [
+      "FEAT",
+      "New invocation"
+    ]
+  },
+  "spells": {
+    "cantrips": [
+      "Blade Ward",
+      "Bone Chill",
+      "Booming Blade",
+      "Eldritch Blast",
+      "Friends",
+      "Mage Hand",
+      "Minor Illusion",
+      "Poison Spray",
+      "Toll the Dead",
+      "True Strike"
+    ],
+    "unlocks": {
+      "1": [
+        "Armour of Agathys",
+        "Arms of Hadar",
+        "Charm Person",
+        "Expeditious Retreat",
+        "Hellish Rebuke",
+        "Hex",
+        "Protection from Evil and Good",
+        "Witch Bolt"
+      ],
+      "3": [
+        "Cloud of Daggers",
+        "Crown of Madness",
+        "Darkness",
+        "Enthrall",
+        "Hold Person",
+        "Invisibility",
+        "Mirror Image",
+        "Misty Step",
+        "Ray of Enfeeblement",
+        "Shatter"
+      ],
+      "5": [
+        "Counterspell",
+        "Fear",
+        "Fly",
+        "Gaseous Form",
+        "Hunger of Hadar",
+        "Hypnotic Pattern",
+        "Remove Curse",
+        "Vampiric Touch"
+      ],
+      "7": [
+        "Banishment",
+        "Blight",
+        "Dimension Door"
+      ],
+      "9": [
+        "Hold Monster"
+      ],
+      "11": [
+        "Mystic Arcanum: choose 1 of Arcane Gate, Circle of Death, Create Undead, Eyebite"
+      ]
+    },
+    "subclass": {
+      "The Fiend": {
+        "1": [
+          "Burning Hands",
+          "Command"
+        ],
+        "3": [
+          "Blindness",
+          "Scorching Ray"
+        ],
+        "5": [
+          "Fireball",
+          "Stinking Cloud"
+        ],
+        "7": [
+          "Fire Shield",
+          "Wall of Fire"
+        ],
+        "9": [
+          "Flame Strike",
+          "Insect Plague"
+        ]
+      },
+      "The Great Old One": {
+        "1": [
+          "Dissonant Whispers",
+          "Tasha's Hideous Laughter"
+        ],
+        "3": [
+          "Detect Thoughts",
+          "Phantasmal Force"
+        ],
+        "5": [
+          "Bestow Curse",
+          "Slow"
+        ],
+        "7": [
+          "Confusion",
+          "Dominate Beast"
+        ],
+        "9": [
+          "Dominate Person",
+          "Telekinesis"
+        ]
+      },
+      "The Archfey": {
+        "1": [
+          "Faerie Fire",
+          "Sleep"
+        ],
+        "3": [
+          "Calm Emotions",
+          "Phantasmal Force"
+        ],
+        "5": [
+          "Blink",
+          "Plant Growth"
+        ],
+        "7": [
+          "Dominate Beast",
+          "Greater Invisibility"
+        ],
+        "9": [
+          "Dominate Person",
+          "Seeming"
+        ]
+      },
+      "Hexblade": {
+        "1": [
+          "Shield",
+          "Wrathful Smite"
+        ],
+        "3": [
+          "Blur",
+          "Branding Smite"
+        ],
+        "5": [
+          "Blink",
+          "Elemental Weapon"
+        ],
+        "7": [
+          "Phantasmal Killer",
+          "Staggering Smite"
+        ],
+        "9": [
+          "Banishing Smite",
+          "Cone of Cold"
+        ]
+      }
+    }
+  },
+  "learning": {
+    "1": {
+      "cantrips": 2,
+      "spells": 2
+    },
+    "2": {
+      "spells": 1
+    },
+    "3": {
+      "spells": 1
+    },
+    "4": {
+      "cantrips": 1,
+      "spells": 1
+    },
+    "5": {
+      "spells": 1
+    },
+    "6": {
+      "spells": 1
+    },
+    "7": {
+      "spells": 1
+    },
+    "8": {
+      "spells": 1
+    },
+    "9": {
+      "spells": 1
+    },
+    "10": {
+      "cantrips": 1,
+      "spells": 1
+    },
+    "11": {
+      "spells": 2,
+      "note": "1 Warlock spell + Mystic Arcanum: one 6th-level spell, castable once per long rest"
+    },
+    "12": {
+      "spells": 1
+    }
+  },
+  "picks": {
+    "2": [
+      {
+        "name": "Eldritch Invocations",
+        "count": 2,
+        "options": [
+          "Agonising Blast",
+          "Armour of Shadows",
+          "Beast Speech",
+          "Beguiling Influence",
+          "Devil’s Sight",
+          "Dreadful Word",
+          "Fiendish Vigour",
+          "Gaze of Two Minds",
+          "Lifedrinker",
+          "Mask of Many Faces",
+          "Minions of Chaos",
+          "Mire the Mind",
+          "Misty Visions",
+          "One with Shadows",
+          "Otherworldly Leap",
+          "Repelling Blast",
+          "Sculptor of Flesh",
+          "Sign of Ill Omen",
+          "Thief of Five Fates",
+          "Thirsting Blade",
+          "Visions of Distant Realms",
+          "Whispers of the Grave",
+          "Witch Sight"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "name": "Pact Boon",
+        "count": 1,
+        "options": [
+          "Pact of the Blade",
+          "Pact of the Chain",
+          "Pact of the Tome"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "name": "Eldritch Invocations",
+        "count": 1,
+        "options": [
+          "Agonising Blast",
+          "Armour of Shadows",
+          "Beast Speech",
+          "Beguiling Influence",
+          "Devil’s Sight",
+          "Dreadful Word",
+          "Fiendish Vigour",
+          "Gaze of Two Minds",
+          "Lifedrinker",
+          "Mask of Many Faces",
+          "Minions of Chaos",
+          "Mire the Mind",
+          "Misty Visions",
+          "One with Shadows",
+          "Otherworldly Leap",
+          "Repelling Blast",
+          "Sculptor of Flesh",
+          "Sign of Ill Omen",
+          "Thief of Five Fates",
+          "Thirsting Blade",
+          "Visions of Distant Realms",
+          "Whispers of the Grave",
+          "Witch Sight"
+        ]
+      }
+    ],
+    "7": [
+      {
+        "name": "Eldritch Invocations",
+        "count": 1,
+        "options": [
+          "Agonising Blast",
+          "Armour of Shadows",
+          "Beast Speech",
+          "Beguiling Influence",
+          "Devil’s Sight",
+          "Dreadful Word",
+          "Fiendish Vigour",
+          "Gaze of Two Minds",
+          "Lifedrinker",
+          "Mask of Many Faces",
+          "Minions of Chaos",
+          "Mire the Mind",
+          "Misty Visions",
+          "One with Shadows",
+          "Otherworldly Leap",
+          "Repelling Blast",
+          "Sculptor of Flesh",
+          "Sign of Ill Omen",
+          "Thief of Five Fates",
+          "Thirsting Blade",
+          "Visions of Distant Realms",
+          "Whispers of the Grave",
+          "Witch Sight"
+        ]
+      }
+    ],
+    "9": [
+      {
+        "name": "Eldritch Invocations",
+        "count": 1,
+        "options": [
+          "Agonising Blast",
+          "Armour of Shadows",
+          "Beast Speech",
+          "Beguiling Influence",
+          "Devil’s Sight",
+          "Dreadful Word",
+          "Fiendish Vigour",
+          "Gaze of Two Minds",
+          "Lifedrinker",
+          "Mask of Many Faces",
+          "Minions of Chaos",
+          "Mire the Mind",
+          "Misty Visions",
+          "One with Shadows",
+          "Otherworldly Leap",
+          "Repelling Blast",
+          "Sculptor of Flesh",
+          "Sign of Ill Omen",
+          "Thief of Five Fates",
+          "Thirsting Blade",
+          "Visions of Distant Realms",
+          "Whispers of the Grave",
+          "Witch Sight"
+        ]
+      }
+    ],
+    "12": [
+      {
+        "name": "Eldritch Invocations",
+        "count": 1,
+        "options": [
+          "Agonising Blast",
+          "Armour of Shadows",
+          "Beast Speech",
+          "Beguiling Influence",
+          "Devil’s Sight",
+          "Dreadful Word",
+          "Fiendish Vigour",
+          "Gaze of Two Minds",
+          "Lifedrinker",
+          "Mask of Many Faces",
+          "Minions of Chaos",
+          "Mire the Mind",
+          "Misty Visions",
+          "One with Shadows",
+          "Otherworldly Leap",
+          "Repelling Blast",
+          "Sculptor of Flesh",
+          "Sign of Ill Omen",
+          "Thief of Five Fates",
+          "Thirsting Blade",
+          "Visions of Distant Realms",
+          "Whispers of the Grave",
+          "Witch Sight"
+        ]
+      }
+    ]
+  },
+  "subclassFeatures": {
+    "The Fiend": {
+      "1": [
+        "Dark One's Blessing"
+      ],
+      "6": [
+        "Dark One's Own Luck"
+      ],
+      "10": [
+        "Fiendish Resilience"
+      ]
+    },
+    "The Great Old One": {
+      "1": [
+        "Mortal Reminder"
+      ],
+      "6": [
+        "Entropic Ward"
+      ],
+      "10": [
+        "Thought Shield"
+      ]
+    },
+    "The Archfey": {
+      "1": [
+        "Fey Presence"
+      ],
+      "6": [
+        "Misty Escape"
+      ],
+      "10": [
+        "Beguiling Defenses"
+      ]
+    },
+    "Hexblade": {
+      "1": [
+        "Hexblade's Curse",
+        "Hex Warrior",
+        "Bind Hexed Weapon"
+      ],
+      "6": [
+        "Accursed Spectre"
+      ],
+      "10": [
+        "Armour of Hexes"
+      ]
+    }
+  }
+}

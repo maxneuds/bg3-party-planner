@@ -1,0 +1,215 @@
+{
+  "name": "Rogue",
+  "hitDie": 8,
+  "savingThrows": [
+    "DEX",
+    "INT"
+  ],
+  "armourProficiencies": [
+    "Light armour"
+  ],
+  "weaponProficiencies": [
+    "Simple weapons",
+    "Hand crossbows",
+    "Longswords",
+    "Rapiers",
+    "Shortswords"
+  ],
+  "spellcasting": null,
+  "subclassSpellcasting": {
+    "Arcane Trickster": "INT"
+  },
+  "subclassLevel": 3,
+  "subclasses": [
+    "Thief",
+    "Arcane Trickster",
+    "Assassin",
+    "Swashbuckler"
+  ],
+  "levels": {
+    "1": [
+      "Sneak Attack (1d6)",
+      "Expertise (2 skills)"
+    ],
+    "2": [
+      "Cunning Action: Dash / Disengage / Hide"
+    ],
+    "3": [
+      "Sneak Attack 2d6"
+    ],
+    "4": [
+      "FEAT"
+    ],
+    "5": [
+      "Uncanny Dodge",
+      "Sneak Attack 3d6"
+    ],
+    "6": [
+      "Expertise (2 skills)"
+    ],
+    "7": [
+      "Evasion",
+      "Sneak Attack 4d6"
+    ],
+    "8": [
+      "FEAT"
+    ],
+    "9": [
+      "Sneak Attack 5d6"
+    ],
+    "10": [
+      "FEAT"
+    ],
+    "11": [
+      "Reliable Talent",
+      "Sneak Attack 6d6"
+    ],
+    "12": [
+      "FEAT"
+    ]
+  },
+  "spells": {
+    "cantrips": [],
+    "unlocks": {},
+    "subclass": {
+      "Arcane Trickster": {
+        "3": [
+          "Mage Hand Legerdemain + 2 Wizard cantrips + 3 level 1 Wizard spells (2 from Enchantment/Illusion)"
+        ],
+        "4": [
+          "1 more Wizard spell"
+        ],
+        "7": [
+          "1 more Wizard spell",
+          "Level 2 spell slots"
+        ],
+        "8": [
+          "1 more Wizard spell"
+        ],
+        "10": [
+          "1 more Wizard cantrip + 1 more Wizard spell"
+        ],
+        "11": [
+          "1 more Wizard spell"
+        ]
+      }
+    }
+  },
+  "subclassLearning": {
+    "Arcane Trickster": {
+      "3": {
+        "cantrips": 2,
+        "spells": 3,
+        "note": "Mage Hand is always known · 2 spells from Enchantment or Illusion + 1 from any school"
+      },
+      "4": {
+        "spells": 1
+      },
+      "7": {
+        "spells": 1,
+        "note": "Enchantment or Illusion only"
+      },
+      "8": {
+        "spells": 1
+      },
+      "10": {
+        "cantrips": 1,
+        "spells": 1,
+        "note": "Spell: Enchantment or Illusion only"
+      },
+      "11": {
+        "spells": 1
+      }
+    }
+  },
+  "picks": {
+    "1": [
+      {
+        "name": "Expertise",
+        "count": 2,
+        "options": [
+          "Acrobatics",
+          "Animal Handling",
+          "Arcana",
+          "Athletics",
+          "Deception",
+          "History",
+          "Insight",
+          "Intimidation",
+          "Investigation",
+          "Medicine",
+          "Nature",
+          "Perception",
+          "Performance",
+          "Persuasion",
+          "Religion",
+          "Sleight of Hand",
+          "Stealth",
+          "Survival"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "name": "Expertise",
+        "count": 2,
+        "options": [
+          "Acrobatics",
+          "Animal Handling",
+          "Arcana",
+          "Athletics",
+          "Deception",
+          "History",
+          "Insight",
+          "Intimidation",
+          "Investigation",
+          "Medicine",
+          "Nature",
+          "Perception",
+          "Performance",
+          "Persuasion",
+          "Religion",
+          "Sleight of Hand",
+          "Stealth",
+          "Survival"
+        ]
+      }
+    ]
+  },
+  "subclassFeatures": {
+    "Thief": {
+      "3": [
+        "Fast Hands (extra bonus action)",
+        "Second-Story Work"
+      ],
+      "9": [
+        "Supreme Sneak"
+      ]
+    },
+    "Assassin": {
+      "3": [
+        "Assassinate: Initiative",
+        "Assassinate: Ambush",
+        "Assassin's Alacrity"
+      ]
+    },
+    "Arcane Trickster": {
+      "3": [
+        "Mage Hand Legerdemain"
+      ],
+      "9": [
+        "Magical Ambush"
+      ]
+    },
+    "Swashbuckler": {
+      "3": [
+        "Fancy Footwork",
+        "Rakish Audacity",
+        "Dirty Tricks"
+      ],
+      "9": [
+        "Panache"
+      ]
+    }
+  }
+}

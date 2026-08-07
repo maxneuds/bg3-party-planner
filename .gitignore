@@ -1,0 +1,75 @@
+# --- dependencies -----------------------------------------------------------
+node_modules/
+.pnpm-store/
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+.pnp.*
+
+# --- build output -----------------------------------------------------------
+dist/
+dist-ssr/
+*.local
+
+# --- vite / tooling caches --------------------------------------------------
+.vite/
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# --- environment ------------------------------------------------------------
+# Real credentials live in .env; .env.example is committed as the template.
+.env
+.env.*
+!.env.example
+
+# --- database backups -------------------------------------------------------
+# JSON dumps of the CouchDB store. The reference data in public/data/ IS
+# committed on purpose — these are per-user party dumps, so they are not.
+backups/
+*.couch-backup.json
+
+# --- logs -------------------------------------------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# --- binaries -----------------------------------------------------------
+# Compiled/executable artifacts, archives and media blobs don't belong in git.
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+*.o
+*.obj
+*.class
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.sqlite
+*.sqlite3
+*.db
+
+# --- editors / OS -----------------------------------------------------------
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# VS Code: keep the shared workspace config, ignore per-user state.
+.vscode/*
+!.vscode/tasks.json
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+.history/

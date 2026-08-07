@@ -1,0 +1,247 @@
+{
+  "name": "Paladin",
+  "hitDie": 10,
+  "savingThrows": [
+    "WIS",
+    "CHA"
+  ],
+  "armourProficiencies": [
+    "Light armour",
+    "Medium armour",
+    "Heavy armour",
+    "Shields"
+  ],
+  "weaponProficiencies": [
+    "Simple weapons",
+    "Martial weapons"
+  ],
+  "spellcasting": "CHA",
+  "subclassLevel": 1,
+  "fightingStyles": [
+    "Defence",
+    "Duelling",
+    "Great Weapon Fighting",
+    "Protection"
+  ],
+  "subclasses": [
+    "Oath of Devotion",
+    "Oath of the Ancients",
+    "Oath of Vengeance",
+    "Oath of the Crown",
+    "Oathbreaker"
+  ],
+  "levels": {
+    "1": [
+      "Lay on Hands (3 charges)",
+      "Divine Sense",
+      "Channel Oath",
+      "Oath spells"
+    ],
+    "2": [
+      "Fighting Style",
+      "Divine Smite",
+      "Spellcasting (CHA)"
+    ],
+    "3": [
+      "Additional Channel Oath ability",
+      "Divine Health",
+      "Lay on Hands charge +1"
+    ],
+    "4": [
+      "FEAT"
+    ],
+    "5": [
+      "Extra Attack",
+      "2nd-level spells"
+    ],
+    "6": [
+      "Aura of Protection"
+    ],
+    "7": [
+      "Subclass aura"
+    ],
+    "8": [
+      "FEAT"
+    ],
+    "9": [
+      "3rd-level spells"
+    ],
+    "10": [
+      "Aura of Courage"
+    ],
+    "11": [
+      "Improved Divine Smite"
+    ],
+    "12": [
+      "FEAT"
+    ]
+  },
+  "spells": {
+    "cantrips": [],
+    "unlocks": {
+      "2": [
+        "Bless",
+        "Command",
+        "Compelled Duel",
+        "Cure Wounds",
+        "Divine Favour",
+        "Heroism",
+        "Protection from Evil and Good",
+        "Searing Smite",
+        "Shield of Faith",
+        "Thunderous Smite",
+        "Wrathful Smite"
+      ],
+      "5": [
+        "Aid",
+        "Branding Smite",
+        "Lesser Restoration",
+        "Magic Weapon",
+        "Protection from Poison"
+      ],
+      "9": [
+        "Blinding Smite",
+        "Crusader's Mantle",
+        "Daylight",
+        "Elemental Weapon",
+        "Remove Curse",
+        "Revivify"
+      ]
+    },
+    "subclass": {
+      "Oath of Devotion": {
+        "3": [
+          "Protection from Evil and Good",
+          "Sanctuary"
+        ],
+        "5": [
+          "Lesser Restoration",
+          "Silence"
+        ],
+        "9": [
+          "Beacon of Hope",
+          "Remove Curse"
+        ]
+      },
+      "Oath of the Ancients": {
+        "3": [
+          "Ensnaring Strike",
+          "Speak with Animals"
+        ],
+        "5": [
+          "Misty Step",
+          "Moonbeam"
+        ],
+        "9": [
+          "Plant Growth",
+          "Protection from Energy"
+        ]
+      },
+      "Oath of Vengeance": {
+        "3": [
+          "Bane",
+          "Hunter's Mark"
+        ],
+        "5": [
+          "Hold Person",
+          "Misty Step"
+        ],
+        "9": [
+          "Haste",
+          "Protection from Energy"
+        ]
+      },
+      "Oath of the Crown": {
+        "3": [
+          "Command",
+          "Compelled Duel"
+        ],
+        "5": [
+          "Aid",
+          "Warding Bond"
+        ],
+        "9": [
+          "Mass Healing Word",
+          "Spirit Guardians"
+        ]
+      },
+      "Oathbreaker": {
+        "3": [
+          "Hellish Rebuke",
+          "Inflict Wounds"
+        ],
+        "5": [
+          "Crown of Madness",
+          "Darkness"
+        ],
+        "9": [
+          "Animate Dead",
+          "Bestow Curse"
+        ]
+      }
+    }
+  },
+  "subclassFeatures": {
+    "Oath of Devotion": {
+      "1": [
+        "Oath spells (always prepared)"
+      ],
+      "3": [
+        "Channel Oath: Sacred Weapon",
+        "Channel Oath: Turn the Unholy"
+      ],
+      "7": [
+        "Aura of Devotion"
+      ]
+    },
+    "Oath of the Ancients": {
+      "1": [
+        "Oath spells (always prepared)"
+      ],
+      "3": [
+        "Channel Oath: Nature's Wrath",
+        "Channel Oath: Turn the Faithless"
+      ],
+      "7": [
+        "Aura of Warding"
+      ]
+    },
+    "Oath of Vengeance": {
+      "1": [
+        "Oath spells (always prepared)"
+      ],
+      "3": [
+        "Channel Oath: Abjure Enemy",
+        "Channel Oath: Vow of Enmity"
+      ],
+      "7": [
+        "Relentless Avenger"
+      ]
+    },
+    "Oath of the Crown": {
+      "1": [
+        "Oath spells (always prepared)"
+      ],
+      "3": [
+        "Channel Oath: Champion Challenge",
+        "Channel Oath: Turn the Tide"
+      ],
+      "7": [
+        "Divine Allegiance"
+      ]
+    },
+    "Oathbreaker": {
+      "1": [
+        "Oath spells (always prepared)",
+        "Channel Oath: Spiteful Suffering"
+      ],
+      "3": [
+        "Channel Oath: Control Undead",
+        "Channel Oath: Dreadful Aspect"
+      ],
+      "7": [
+        "Aura of Hate"
+      ]
+    }
+  }
+}

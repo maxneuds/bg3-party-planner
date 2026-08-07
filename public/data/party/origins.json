@@ -1,0 +1,530 @@
+[
+  {
+    "id": "astarion",
+    "label": "Astarion",
+    "short": "Astarion",
+    "tag": "Rogue",
+    "name": "Astarion",
+    "subtitle": "High Elf · Rogue",
+    "accent": "#7A2E4A",
+    "role": "A high-elf rogue and vampire spawn. Built for stealth, burst damage from Sneak Attack, and skill coverage — lockpicking, traps, and conversation checks.",
+    "facts": [
+      {
+        "k": "Race",
+        "v": "High Elf"
+      },
+      {
+        "k": "Origin",
+        "v": "Companion"
+      }
+    ],
+    "abilities": [
+      {
+        "k": "STR",
+        "s": 8
+      },
+      {
+        "k": "DEX",
+        "s": 17
+      },
+      {
+        "k": "CON",
+        "s": 14
+      },
+      {
+        "k": "INT",
+        "s": 13
+      },
+      {
+        "k": "WIS",
+        "s": 13
+      },
+      {
+        "k": "CHA",
+        "s": 10
+      }
+    ],
+    "classSplit": [
+      {
+        "cls": "Rogue",
+        "sub": "Thief",
+        "level": 1
+      }
+    ],
+    "proficiencies": [
+      "Stealth",
+      "Sleight of Hand",
+      "Perception",
+      "Persuasion",
+      "Acrobatics"
+    ],
+    "features": [
+      {
+        "name": "Sneak Attack",
+        "desc": "Bonus damage when you have advantage or an ally flanks."
+      },
+      {
+        "name": "Expertise",
+        "desc": "Double proficiency on two chosen skills."
+      }
+    ]
+  },
+  {
+    "id": "gale",
+    "label": "Gale",
+    "short": "Gale",
+    "tag": "Wizard",
+    "name": "Gale",
+    "subtitle": "Human · Wizard",
+    "accent": "#3A4E8C",
+    "role": "A human wizard of Waterdeep. A full arcane caster with the widest spellbook in the game — scribe scrolls to learn nearly anything.",
+    "facts": [
+      {
+        "k": "Race",
+        "v": "Human"
+      },
+      {
+        "k": "Origin",
+        "v": "Companion"
+      }
+    ],
+    "abilities": [
+      {
+        "k": "STR",
+        "s": 9
+      },
+      {
+        "k": "DEX",
+        "s": 14
+      },
+      {
+        "k": "CON",
+        "s": 15
+      },
+      {
+        "k": "INT",
+        "s": 16
+      },
+      {
+        "k": "WIS",
+        "s": 11
+      },
+      {
+        "k": "CHA",
+        "s": 13
+      }
+    ],
+    "classSplit": [
+      {
+        "cls": "Wizard",
+        "sub": "Evocation",
+        "level": 1
+      }
+    ],
+    "proficiencies": [
+      "Arcana",
+      "History",
+      "Investigation",
+      "Insight"
+    ],
+    "features": [
+      {
+        "name": "Arcane Recovery",
+        "desc": "Recover spell slots on a short rest."
+      },
+      {
+        "name": "Sculpt Spells",
+        "desc": "Evocation: shield allies from your own AoE."
+      }
+    ]
+  },
+  {
+    "id": "laezel",
+    "label": "Lae'zel",
+    "short": "Lae'zel",
+    "tag": "Fighter",
+    "name": "Lae'zel",
+    "subtitle": "Githyanki · Fighter",
+    "accent": "#4E7A2E",
+    "role": "A githyanki warrior. A durable martial powerhouse — heavy armour, multiple attacks, and maneuvers that control the battlefield.",
+    "facts": [
+      {
+        "k": "Race",
+        "v": "Githyanki"
+      },
+      {
+        "k": "Origin",
+        "v": "Companion"
+      }
+    ],
+    "abilities": [
+      {
+        "k": "STR",
+        "s": 17
+      },
+      {
+        "k": "DEX",
+        "s": 13
+      },
+      {
+        "k": "CON",
+        "s": 14
+      },
+      {
+        "k": "INT",
+        "s": 10
+      },
+      {
+        "k": "WIS",
+        "s": 12
+      },
+      {
+        "k": "CHA",
+        "s": 8
+      }
+    ],
+    "classSplit": [
+      {
+        "cls": "Fighter",
+        "sub": "Battle Master",
+        "level": 1
+      }
+    ],
+    "proficiencies": [
+      "Athletics",
+      "Acrobatics",
+      "Intimidation",
+      "Survival"
+    ],
+    "features": [
+      {
+        "name": "Second Wind",
+        "desc": "Bonus-action self-heal in combat."
+      },
+      {
+        "name": "Combat Superiority",
+        "desc": "Battle Master maneuvers spend dice for effects."
+      }
+    ]
+  },
+  {
+    "id": "shadowheart",
+    "label": "Shadowheart",
+    "short": "Shadowheart",
+    "tag": "Cleric",
+    "name": "Shadowheart",
+    "subtitle": "Half-Elf · Cleric",
+    "accent": "#5A3A7A",
+    "role": "A half-elf cleric of Shar. A flexible divine caster and secondary healer with Trickery Domain misdirection and strong control spells.",
+    "facts": [
+      {
+        "k": "Race",
+        "v": "Half-Elf"
+      },
+      {
+        "k": "Origin",
+        "v": "Companion"
+      }
+    ],
+    "abilities": [
+      {
+        "k": "STR",
+        "s": 13
+      },
+      {
+        "k": "DEX",
+        "s": 12
+      },
+      {
+        "k": "CON",
+        "s": 14
+      },
+      {
+        "k": "INT",
+        "s": 10
+      },
+      {
+        "k": "WIS",
+        "s": 16
+      },
+      {
+        "k": "CHA",
+        "s": 13
+      }
+    ],
+    "classSplit": [
+      {
+        "cls": "Cleric",
+        "sub": "Trickery Domain",
+        "level": 1
+      }
+    ],
+    "proficiencies": [
+      "Religion",
+      "Insight",
+      "Medicine",
+      "Stealth"
+    ],
+    "features": [
+      {
+        "name": "Channel Divinity",
+        "desc": "Invoke Shar for domain effects."
+      },
+      {
+        "name": "Blessing of the Trickster",
+        "desc": "Grant an ally advantage on Stealth."
+      }
+    ]
+  },
+  {
+    "id": "wyll",
+    "label": "Wyll",
+    "short": "Wyll",
+    "tag": "Warlock",
+    "name": "Wyll",
+    "subtitle": "Human · Warlock",
+    "accent": "#8C5A2E",
+    "role": "A human warlock, the Blade of Frontiers. Reliable at-will Eldritch Blast damage, short-rest spell slots, and pact features.",
+    "facts": [
+      {
+        "k": "Race",
+        "v": "Human"
+      },
+      {
+        "k": "Origin",
+        "v": "Companion"
+      }
+    ],
+    "abilities": [
+      {
+        "k": "STR",
+        "s": 13
+      },
+      {
+        "k": "DEX",
+        "s": 14
+      },
+      {
+        "k": "CON",
+        "s": 13
+      },
+      {
+        "k": "INT",
+        "s": 13
+      },
+      {
+        "k": "WIS",
+        "s": 11
+      },
+      {
+        "k": "CHA",
+        "s": 16
+      }
+    ],
+    "classSplit": [
+      {
+        "cls": "Warlock",
+        "sub": "The Fiend",
+        "level": 1
+      }
+    ],
+    "proficiencies": [
+      "Arcana",
+      "Deception",
+      "Persuasion",
+      "Intimidation"
+    ],
+    "features": [
+      {
+        "name": "Eldritch Blast",
+        "desc": "Scaling at-will ranged cantrip."
+      },
+      {
+        "name": "Pact Magic",
+        "desc": "Few but always max-level slots, refreshed on short rest."
+      }
+    ]
+  },
+  {
+    "id": "karlach",
+    "label": "Karlach",
+    "short": "Karlach",
+    "tag": "Barbarian",
+    "name": "Karlach",
+    "subtitle": "Tiefling · Barbarian",
+    "accent": "#B4472B",
+    "role": "A Zariel tiefling barbarian with an infernal engine for a heart. Enters a Rage for damage resistance and huge melee output.",
+    "facts": [
+      {
+        "k": "Race",
+        "v": "Tiefling (Zariel)"
+      },
+      {
+        "k": "Origin",
+        "v": "Companion"
+      }
+    ],
+    "abilities": [
+      {
+        "k": "STR",
+        "s": 17
+      },
+      {
+        "k": "DEX",
+        "s": 13
+      },
+      {
+        "k": "CON",
+        "s": 15
+      },
+      {
+        "k": "INT",
+        "s": 8
+      },
+      {
+        "k": "WIS",
+        "s": 10
+      },
+      {
+        "k": "CHA",
+        "s": 13
+      }
+    ],
+    "classSplit": [
+      {
+        "cls": "Barbarian",
+        "sub": "Berserker",
+        "level": 1
+      }
+    ],
+    "proficiencies": [
+      "Athletics",
+      "Intimidation",
+      "Survival",
+      "Perception"
+    ],
+    "features": [
+      {
+        "name": "Rage",
+        "desc": "Resistance to physical damage and bonus melee damage."
+      },
+      {
+        "name": "Frenzy",
+        "desc": "Berserker: a bonus-action attack while raging."
+      }
+    ]
+  },
+  {
+    "id": "durge",
+    "label": "The Dark Urge",
+    "short": "Dark Urge",
+    "tag": "Custom",
+    "name": "The Dark Urge",
+    "subtitle": "Dragonborn · choose your class",
+    "accent": "#6E2E2E",
+    "role": "A fully customizable origin with a dark, murderous backstory. Pick any race and class — a blank slate with narrative weight.",
+    "facts": [
+      {
+        "k": "Race",
+        "v": "Dragonborn"
+      },
+      {
+        "k": "Origin",
+        "v": "The Dark Urge"
+      }
+    ],
+    "abilities": [
+      {
+        "k": "STR",
+        "s": 15
+      },
+      {
+        "k": "DEX",
+        "s": 14
+      },
+      {
+        "k": "CON",
+        "s": 13
+      },
+      {
+        "k": "INT",
+        "s": 10
+      },
+      {
+        "k": "WIS",
+        "s": 12
+      },
+      {
+        "k": "CHA",
+        "s": 8
+      }
+    ],
+    "classSplit": [
+      {
+        "cls": "Fighter",
+        "sub": "Choose subclass",
+        "level": 1
+      }
+    ],
+    "proficiencies": [
+      "Intimidation",
+      "Perception"
+    ],
+    "features": []
+  },
+  {
+    "id": "custom",
+    "label": "Custom character",
+    "short": "New Hero",
+    "tag": "Custom",
+    "name": "New Hero",
+    "subtitle": "Custom build",
+    "accent": "#2F6B5E",
+    "role": "A blank custom build. Set the ability scores, classes, and proficiencies, then equip gear from the catalog.",
+    "facts": [
+      {
+        "k": "Race",
+        "v": "—"
+      },
+      {
+        "k": "Origin",
+        "v": "Custom"
+      }
+    ],
+    "abilities": [
+      {
+        "k": "STR",
+        "s": 10
+      },
+      {
+        "k": "DEX",
+        "s": 10
+      },
+      {
+        "k": "CON",
+        "s": 10
+      },
+      {
+        "k": "INT",
+        "s": 10
+      },
+      {
+        "k": "WIS",
+        "s": 10
+      },
+      {
+        "k": "CHA",
+        "s": 10
+      }
+    ],
+    "classSplit": [
+      {
+        "cls": "Fighter",
+        "sub": "",
+        "level": 1
+      }
+    ],
+    "proficiencies": [],
+    "features": []
+  }
+]

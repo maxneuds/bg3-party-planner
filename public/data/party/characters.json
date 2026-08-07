@@ -1,0 +1,1068 @@
+[
+  {
+    "id": "bardadin",
+    "short": "Bardadin",
+    "tag": "Pal/Bard",
+    "name": "The Oathsong",
+    "subtitle": "Oath of Vengeance Paladin × College of Lore Bard",
+    "accent": "#7B2D3A",
+    "role": "A charisma-fuelled frontliner who fills three seats at once: the party face, a burst nuke that dumps spell slots into Divine Smite, and a walking save-station whose Aura of Protection keeps everyone standing.",
+    "facts": [
+      {
+        "k": "Armour",
+        "v": "AC 21"
+      },
+      {
+        "k": "Hit Points",
+        "v": "~110"
+      }
+    ],
+    "abilities": [
+      {
+        "k": "STR",
+        "s": 8
+      },
+      {
+        "k": "DEX",
+        "s": 16
+      },
+      {
+        "k": "CON",
+        "s": 14
+      },
+      {
+        "k": "INT",
+        "s": 8
+      },
+      {
+        "k": "WIS",
+        "s": 10
+      },
+      {
+        "k": "CHA",
+        "s": 20
+      }
+    ],
+    "classSplit": [
+      {
+        "cls": "Paladin",
+        "sub": "Oath of Vengeance",
+        "level": 6
+      },
+      {
+        "cls": "Bard",
+        "sub": "College of Lore",
+        "level": 6
+      }
+    ],
+    "features": [
+      {
+        "name": "Aura of Protection",
+        "desc": "+5 to all saves for you and nearby allies."
+      },
+      {
+        "name": "Divine Smite",
+        "desc": "Burn any spell slot for a burst of radiant damage."
+      },
+      {
+        "name": "Cutting Words",
+        "desc": "Reaction to sap an enemy attack or check."
+      },
+      {
+        "name": "Vow of Enmity",
+        "desc": "Advantage on every attack against a marked foe."
+      },
+      {
+        "name": "Extra Attack",
+        "desc": "Two weapon strikes per Attack action."
+      },
+      {
+        "name": "Font of Inspiration",
+        "desc": "Bardic Inspiration recharges on a short rest."
+      }
+    ],
+    "progression": [
+      {
+        "lvl": 1,
+        "cls": "Paladin",
+        "clvl": 1,
+        "title": "Oath initiate",
+        "choices": [
+          "Heavy armour & shield proficiency",
+          "Lay on Hands healing pool",
+          "Divine Sense",
+          "CON saving-throw proficiency"
+        ],
+        "pick": "Skills: Persuasion, Intimidation"
+      },
+      {
+        "lvl": 2,
+        "cls": "Paladin",
+        "clvl": 2,
+        "title": "Divine Smite comes online",
+        "choices": [
+          "Fighting Style: Dueling (+2 dmg one-handed)",
+          "Divine Smite",
+          "Prepare 1st-level Paladin spells"
+        ],
+        "pick": "Spells: Bless, Command"
+      },
+      {
+        "lvl": 3,
+        "cls": "Bard",
+        "clvl": 1,
+        "title": "Multiclass into Bard",
+        "choices": [
+          "Bardic Inspiration (d6)",
+          "Two cantrips",
+          "Charisma spellcasting"
+        ],
+        "pick": "Cantrips: Vicious Mockery, Friends"
+      },
+      {
+        "lvl": 4,
+        "cls": "Bard",
+        "clvl": 2,
+        "title": "Jack of All Trades",
+        "choices": [
+          "Jack of All Trades (½ prof to everything)",
+          "Song of Rest"
+        ],
+        "pick": "Spells: Healing Word, Faerie Fire"
+      },
+      {
+        "lvl": 5,
+        "cls": "Bard",
+        "clvl": 3,
+        "title": "College of Lore",
+        "choices": [
+          "Cutting Words (reaction debuff)",
+          "Expertise ×2",
+          "Bonus proficiencies"
+        ],
+        "pick": "Expertise: Persuasion, Sleight of Hand"
+      },
+      {
+        "lvl": 6,
+        "cls": "Paladin",
+        "clvl": 3,
+        "title": "Oath of Vengeance",
+        "choices": [
+          "Channel Divinity: Vow of Enmity",
+          "Inquisitor’s Might",
+          "Oath spells: Hunter’s Mark, Bane"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 7,
+        "cls": "Paladin",
+        "clvl": 4,
+        "title": "Ability Score Improvement",
+        "choices": [
+          "Feat / ASI"
+        ],
+        "pick": "CHA 16 → 18"
+      },
+      {
+        "lvl": 8,
+        "cls": "Paladin",
+        "clvl": 5,
+        "title": "Extra Attack",
+        "choices": [
+          "Extra Attack",
+          "2nd-level Paladin spells",
+          "Smite scales with higher slots"
+        ],
+        "pick": "Spell: Misty Step"
+      },
+      {
+        "lvl": 9,
+        "cls": "Paladin",
+        "clvl": 6,
+        "title": "Aura of Protection",
+        "choices": [
+          "Aura of Protection — add CHA to all saves within 10 ft"
+        ],
+        "pick": "The build’s defining spike"
+      },
+      {
+        "lvl": 10,
+        "cls": "Bard",
+        "clvl": 4,
+        "title": "Ability Score Improvement",
+        "choices": [
+          "Feat / ASI"
+        ],
+        "pick": "CHA 18 → 20"
+      },
+      {
+        "lvl": 11,
+        "cls": "Bard",
+        "clvl": 5,
+        "title": "Font of Inspiration",
+        "choices": [
+          "Bardic Inspiration recharges on short rest",
+          "Inspiration die → d8",
+          "3rd-level spells (Hypnotic Pattern)"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 12,
+        "cls": "Bard",
+        "clvl": 6,
+        "title": "Additional Magical Secrets",
+        "choices": [
+          "Learn 2 spells from ANY class"
+        ],
+        "pick": "Counterspell + Haste"
+      }
+    ],
+    "spellbook": {
+      "always": [
+        "Vicious Mockery",
+        "Friends",
+        "Blade Ward",
+        "Minor Illusion",
+        "Healing Word",
+        "Faerie Fire",
+        "Hold Person",
+        "Heat Metal",
+        "Misty Step",
+        "Lesser Restoration",
+        "Hypnotic Pattern",
+        "Counterspell",
+        "Glyph of Warding"
+      ],
+      "known": [
+        {
+          "name": "Bless",
+          "prepared": true
+        },
+        {
+          "name": "Command",
+          "prepared": true
+        },
+        {
+          "name": "Compelled Duel",
+          "prepared": true
+        },
+        {
+          "name": "Haste",
+          "prepared": true
+        }
+      ]
+    },
+    "smiteNote": "Spell slots double as smite fuel — hold your highest slots for a crit, then unload.",
+    "loadout": {
+      "mainhand": "duellists-prerogative",
+      "offhand": "shield-of-devotion",
+      "helmet": "helm-of-balduran",
+      "armour": "helldusk-armour",
+      "cloak": "cloak-of-protection",
+      "gloves": "helldusk-gloves",
+      "boots": "helldusk-boots",
+      "amulet": "amulet-of-greater-health",
+      "ring1": "ring-of-free-action",
+      "ring2": "callous-glow-ring"
+    },
+    "proficiencies": [
+      "Persuasion",
+      "Intimidation",
+      "Sleight of Hand",
+      "Perception"
+    ]
+  },
+  {
+    "id": "dawnkeeper",
+    "short": "Starweaver",
+    "tag": "Cleric/Druid",
+    "name": "The Dawnkeeper",
+    "subtitle": "Light Domain Cleric × Circle of Stars Druid",
+    "accent": "#B8862B",
+    "role": "A radiant support-controller who lights up the darkest fights: Radiance of the Dawn and Spirit Guardians grind down packs, Warding Flare and Cosmic Omen bend enemy dice, and Starry Form flips between healing Chalice and long-range Archer beams every turn.",
+    "facts": [
+      {
+        "k": "Armour",
+        "v": "AC 18"
+      },
+      {
+        "k": "Hit Points",
+        "v": "~90"
+      }
+    ],
+    "abilities": [
+      {
+        "k": "STR",
+        "s": 8
+      },
+      {
+        "k": "DEX",
+        "s": 14
+      },
+      {
+        "k": "CON",
+        "s": 14
+      },
+      {
+        "k": "INT",
+        "s": 10
+      },
+      {
+        "k": "WIS",
+        "s": 20
+      },
+      {
+        "k": "CHA",
+        "s": 12
+      }
+    ],
+    "classSplit": [
+      {
+        "cls": "Cleric",
+        "sub": "Light Domain",
+        "level": 6
+      },
+      {
+        "cls": "Druid",
+        "sub": "Circle of the Stars",
+        "level": 6
+      }
+    ],
+    "features": [
+      {
+        "name": "Warding Flare",
+        "desc": "Reaction to impose disadvantage on an attacker."
+      },
+      {
+        "name": "Radiance of the Dawn",
+        "desc": "Channel Divinity: AoE radiant burst, ignores cover."
+      },
+      {
+        "name": "Starry Form",
+        "desc": "Bonus action: Archer beams, Chalice healing, or Dragon AC."
+      },
+      {
+        "name": "Cosmic Omen",
+        "desc": "Reaction dice to boost allies or hinder foes."
+      },
+      {
+        "name": "Spirit Guardians",
+        "desc": "Roaming radiant aura that shreds grouped enemies."
+      },
+      {
+        "name": "Twinkling Constellations",
+        "desc": "Upgrades every Starry Form at Druid 6."
+      }
+    ],
+    "progression": [
+      {
+        "lvl": 1,
+        "cls": "Cleric",
+        "clvl": 1,
+        "title": "Light Domain",
+        "choices": [
+          "Warding Flare (reaction disadvantage)",
+          "Bonus Light cantrip",
+          "Domain spells: Burning Hands, Faerie Fire"
+        ],
+        "pick": "Skills: Perception, Medicine"
+      },
+      {
+        "lvl": 2,
+        "cls": "Cleric",
+        "clvl": 2,
+        "title": "Channel Divinity",
+        "choices": [
+          "Radiance of the Dawn (AoE radiant)",
+          "Turn Undead"
+        ],
+        "pick": "Spells: Guiding Bolt, Aid"
+      },
+      {
+        "lvl": 3,
+        "cls": "Druid",
+        "clvl": 1,
+        "title": "Multiclass into Druid",
+        "choices": [
+          "Druidic + WIS spellcasting stacks with Cleric",
+          "Cantrips: Guidance, Produce Flame"
+        ],
+        "pick": "Spells: Goodberry, Thunderwave"
+      },
+      {
+        "lvl": 4,
+        "cls": "Druid",
+        "clvl": 2,
+        "title": "Circle of Stars",
+        "choices": [
+          "Wild Shape",
+          "Starry Form (Archer / Chalice / Dragon)",
+          "Star Map"
+        ],
+        "pick": "Lead with Chalice for sustain"
+      },
+      {
+        "lvl": 5,
+        "cls": "Druid",
+        "clvl": 3,
+        "title": "Cosmic Omen",
+        "choices": [
+          "Cosmic Omen (reaction dice)",
+          "2nd-level spells: Moonbeam, Flaming Sphere"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 6,
+        "cls": "Druid",
+        "clvl": 4,
+        "title": "Ability Score Improvement",
+        "choices": [
+          "Feat / ASI"
+        ],
+        "pick": "WIS 16 → 18"
+      },
+      {
+        "lvl": 7,
+        "cls": "Druid",
+        "clvl": 5,
+        "title": "Caster level climbs",
+        "choices": [
+          "Combined casting reaches 3rd-level slots",
+          "Call Lightning"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 8,
+        "cls": "Druid",
+        "clvl": 6,
+        "title": "Twinkling Constellations",
+        "choices": [
+          "Archer form fires two beams",
+          "Dragon form better AC",
+          "Chalice heals more"
+        ],
+        "pick": "Star Druid keystone"
+      },
+      {
+        "lvl": 9,
+        "cls": "Cleric",
+        "clvl": 3,
+        "title": "Back to Cleric",
+        "choices": [
+          "2nd-level Cleric spells",
+          "Spiritual Weapon, Prayer of Healing"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 10,
+        "cls": "Cleric",
+        "clvl": 4,
+        "title": "Ability Score Improvement",
+        "choices": [
+          "Feat / ASI"
+        ],
+        "pick": "WIS 18 → 20"
+      },
+      {
+        "lvl": 11,
+        "cls": "Cleric",
+        "clvl": 5,
+        "title": "Spirit Guardians",
+        "choices": [
+          "3rd-level spells",
+          "Spirit Guardians",
+          "Light Domain: Fireball, Daylight"
+        ],
+        "pick": "Your main AoE from here on"
+      },
+      {
+        "lvl": 12,
+        "cls": "Cleric",
+        "clvl": 6,
+        "title": "Improved Warding Flare",
+        "choices": [
+          "Flare to protect allies too",
+          "Extra Channel Divinity charge"
+        ],
+        "pick": ""
+      }
+    ],
+    "spellbook": {
+      "always": [
+        "Guidance",
+        "Sacred Flame",
+        "Produce Flame",
+        "Light",
+        "Resistance",
+        "Guiding Bolt",
+        "Faerie Fire",
+        "Flaming Sphere",
+        "Fireball",
+        "Daylight"
+      ],
+      "known": [
+        {
+          "name": "Bless",
+          "prepared": true
+        },
+        {
+          "name": "Healing Word",
+          "prepared": true
+        },
+        {
+          "name": "Goodberry",
+          "prepared": false
+        },
+        {
+          "name": "Moonbeam",
+          "prepared": true
+        },
+        {
+          "name": "Spiritual Weapon",
+          "prepared": true
+        },
+        {
+          "name": "Aid",
+          "prepared": false
+        },
+        {
+          "name": "Spirit Guardians",
+          "prepared": true
+        },
+        {
+          "name": "Call Lightning",
+          "prepared": false
+        },
+        {
+          "name": "Revivify",
+          "prepared": true
+        }
+      ]
+    },
+    "smiteNote": "Radiance of the Dawn ignores cover and darkness — pop it in the middle of a pack, then follow with Spirit Guardians.",
+    "loadout": {
+      "mainhand": "blood-of-lathander",
+      "offhand": "adamantine-shield",
+      "helmet": "hood-of-the-weave",
+      "armour": "armour-of-moonbasking",
+      "cloak": "cloak-of-protection",
+      "gloves": "gloves-of-belligerent-skies",
+      "boots": "boots-of-aid-and-comfort",
+      "amulet": "amulet-of-the-devout",
+      "ring1": "coruscation-ring",
+      "ring2": "callous-glow-ring"
+    },
+    "proficiencies": [
+      "Perception",
+      "Medicine",
+      "Insight",
+      "Nature"
+    ]
+  },
+  {
+    "id": "cinderbrand",
+    "short": "Emberheart",
+    "tag": "Sorcerer",
+    "name": "The Cinderbrand",
+    "subtitle": "Draconic Bloodline (Red) Sorcerer",
+    "accent": "#B4472B",
+    "role": "A single-minded fire nuke. Draconic Elemental Affinity adds Charisma to every fire roll, Elemental Adept punches through resistance, and Quickened Spell means two Fireballs (or a Fireball plus a Scorching Ray) in a single turn.",
+    "facts": [
+      {
+        "k": "Armour",
+        "v": "AC 15"
+      },
+      {
+        "k": "Hit Points",
+        "v": "~85"
+      }
+    ],
+    "abilities": [
+      {
+        "k": "STR",
+        "s": 8
+      },
+      {
+        "k": "DEX",
+        "s": 14
+      },
+      {
+        "k": "CON",
+        "s": 16
+      },
+      {
+        "k": "INT",
+        "s": 10
+      },
+      {
+        "k": "WIS",
+        "s": 10
+      },
+      {
+        "k": "CHA",
+        "s": 20
+      }
+    ],
+    "classSplit": [
+      {
+        "cls": "Sorcerer",
+        "sub": "Draconic Bloodline",
+        "level": 12
+      }
+    ],
+    "features": [
+      {
+        "name": "Elemental Affinity",
+        "desc": "Add Charisma to every fire-damage roll."
+      },
+      {
+        "name": "Quickened Spell",
+        "desc": "Cast a spell as a bonus action — double up."
+      },
+      {
+        "name": "Twinned Spell",
+        "desc": "Hit two targets with a single-target spell."
+      },
+      {
+        "name": "Draconic Resilience",
+        "desc": "+1 HP per level and 13 + DEX base AC unarmoured."
+      },
+      {
+        "name": "Font of Magic",
+        "desc": "Convert sorcery points to slots and back."
+      },
+      {
+        "name": "Elemental Adept (Fire)",
+        "desc": "Ignore fire resistance; treat 1s as 2s."
+      }
+    ],
+    "progression": [
+      {
+        "lvl": 1,
+        "cls": "Sorcerer",
+        "clvl": 1,
+        "title": "Draconic Bloodline (Red)",
+        "choices": [
+          "Draconic Resilience (+1 HP/level, base AC 13+DEX)",
+          "Cantrips: Fire Bolt, Ray of Frost, Blade Ward",
+          "Spells: Magic Missile, Shield"
+        ],
+        "pick": "Skills: Arcana, Persuasion"
+      },
+      {
+        "lvl": 2,
+        "cls": "Sorcerer",
+        "clvl": 2,
+        "title": "Font of Magic",
+        "choices": [
+          "Sorcery Points",
+          "Convert points ↔ spell slots"
+        ],
+        "pick": "Spell: Burning Hands"
+      },
+      {
+        "lvl": 3,
+        "cls": "Sorcerer",
+        "clvl": 3,
+        "title": "Metamagic",
+        "choices": [
+          "Quickened Spell",
+          "Twinned Spell",
+          "2nd-level spells: Scorching Ray"
+        ],
+        "pick": "Scorching Ray is your Affinity workhorse"
+      },
+      {
+        "lvl": 4,
+        "cls": "Sorcerer",
+        "clvl": 4,
+        "title": "Ability Score Improvement",
+        "choices": [
+          "Feat / ASI"
+        ],
+        "pick": "CHA 16 → 18"
+      },
+      {
+        "lvl": 5,
+        "cls": "Sorcerer",
+        "clvl": 5,
+        "title": "Fireball online",
+        "choices": [
+          "3rd-level spells",
+          "Fireball",
+          "Haste"
+        ],
+        "pick": "The turn the build takes off"
+      },
+      {
+        "lvl": 6,
+        "cls": "Sorcerer",
+        "clvl": 6,
+        "title": "Elemental Affinity",
+        "choices": [
+          "Add CHA to fire damage rolls",
+          "Spend a sorcery point for fire resistance"
+        ],
+        "pick": "+5 to every fire hit"
+      },
+      {
+        "lvl": 7,
+        "cls": "Sorcerer",
+        "clvl": 7,
+        "title": "4th-level spells",
+        "choices": [
+          "Wall of Fire",
+          "Ice Storm",
+          "Dimension Door"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 8,
+        "cls": "Sorcerer",
+        "clvl": 8,
+        "title": "Ability Score Improvement",
+        "choices": [
+          "Feat / ASI"
+        ],
+        "pick": "CHA 18 → 20"
+      },
+      {
+        "lvl": 9,
+        "cls": "Sorcerer",
+        "clvl": 9,
+        "title": "5th-level spells",
+        "choices": [
+          "Cone of Cold",
+          "Insect Plague"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 10,
+        "cls": "Sorcerer",
+        "clvl": 10,
+        "title": "Metamagic + cantrip",
+        "choices": [
+          "Third Metamagic: Heightened Spell",
+          "Bonus cantrip"
+        ],
+        "pick": "Heightened for boss saves"
+      },
+      {
+        "lvl": 11,
+        "cls": "Sorcerer",
+        "clvl": 11,
+        "title": "6th-level spells",
+        "choices": [
+          "Chain Lightning",
+          "Disintegrate"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 12,
+        "cls": "Sorcerer",
+        "clvl": 12,
+        "title": "Ability Score Improvement",
+        "choices": [
+          "Feat / ASI"
+        ],
+        "pick": "Elemental Adept (Fire) — ignore resistance"
+      }
+    ],
+    "spellbook": {
+      "always": [
+        "Fire Bolt",
+        "Ray of Frost",
+        "Blade Ward",
+        "Friends",
+        "Light",
+        "Magic Missile",
+        "Shield",
+        "Burning Hands",
+        "Chromatic Orb",
+        "Scorching Ray",
+        "Misty Step",
+        "Hold Person",
+        "Mirror Image",
+        "Fireball",
+        "Haste",
+        "Counterspell",
+        "Wall of Fire",
+        "Chain Lightning",
+        "Disintegrate"
+      ],
+      "known": []
+    },
+    "smiteNote": "Quicken a Scorching Ray after your Fireball — Elemental Affinity adds +5 to every single ray.",
+    "loadout": {
+      "mainhand": "markoheshkir",
+      "offhand": null,
+      "helmet": "birthright",
+      "armour": "potent-robe",
+      "cloak": "cloak-of-the-weave",
+      "gloves": "quickspell-gloves",
+      "boots": "evasive-shoes",
+      "amulet": "spellcrux-amulet",
+      "ring1": "ring-of-free-action",
+      "ring2": "killers-sweetheart"
+    },
+    "proficiencies": [
+      "Arcana",
+      "Persuasion",
+      "Deception",
+      "Intimidation"
+    ]
+  },
+  {
+    "id": "stillfist",
+    "short": "Fistweaver",
+    "tag": "Monk",
+    "name": "The Still Fist",
+    "subtitle": "Way of the Open Hand Monk",
+    "accent": "#2F6B5E",
+    "role": "A blitz striker who ends fights before they start. Tavern Brawler-boosted Flurry of Blows lands a wall of stuns, Ki-Empowered Strikes cut through resistance, and Stunning Strike locks down the single most dangerous enemy on the field.",
+    "facts": [
+      {
+        "k": "Armour",
+        "v": "AC 19 (unarmoured)"
+      },
+      {
+        "k": "Hit Points",
+        "v": "~95"
+      }
+    ],
+    "abilities": [
+      {
+        "k": "STR",
+        "s": 10
+      },
+      {
+        "k": "DEX",
+        "s": 20
+      },
+      {
+        "k": "CON",
+        "s": 14
+      },
+      {
+        "k": "INT",
+        "s": 8
+      },
+      {
+        "k": "WIS",
+        "s": 16
+      },
+      {
+        "k": "CHA",
+        "s": 10
+      }
+    ],
+    "classSplit": [
+      {
+        "cls": "Monk",
+        "sub": "Way of the Open Hand",
+        "level": 12
+      }
+    ],
+    "features": [
+      {
+        "name": "Flurry of Blows",
+        "desc": "Bonus action: two extra strikes with knock/push/stagger."
+      },
+      {
+        "name": "Stunning Strike",
+        "desc": "Spend ki to stun — the party then auto-crits it."
+      },
+      {
+        "name": "Ki-Empowered Strikes",
+        "desc": "Unarmed hits count as magical, beating resistance."
+      },
+      {
+        "name": "Deflect Missiles",
+        "desc": "Reaction to catch and hurl ranged attacks back."
+      },
+      {
+        "name": "Wholeness of Body",
+        "desc": "Bonus-action self-heal once per short rest."
+      },
+      {
+        "name": "Evasion",
+        "desc": "Take zero damage on a successful DEX save."
+      }
+    ],
+    "progression": [
+      {
+        "lvl": 1,
+        "cls": "Monk",
+        "clvl": 1,
+        "title": "Martial Arts",
+        "choices": [
+          "Unarmoured Defence (10 + DEX + WIS)",
+          "Martial Arts — DEX for unarmed, bonus unarmed strike"
+        ],
+        "pick": "Skills: Acrobatics, Perception"
+      },
+      {
+        "lvl": 2,
+        "cls": "Monk",
+        "clvl": 2,
+        "title": "Ki",
+        "choices": [
+          "Flurry of Blows",
+          "Patient Defence",
+          "Step of the Wind",
+          "Unarmoured Movement"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 3,
+        "cls": "Monk",
+        "clvl": 3,
+        "title": "Way of the Open Hand",
+        "choices": [
+          "Flurry effects: Topple, Push, Stagger",
+          "Deflect Missiles"
+        ],
+        "pick": "Topple gives allies advantage"
+      },
+      {
+        "lvl": 4,
+        "cls": "Monk",
+        "clvl": 4,
+        "title": "Ability Score Improvement",
+        "choices": [
+          "Feat / ASI"
+        ],
+        "pick": "Tavern Brawler — add STR to unarmed hit & damage"
+      },
+      {
+        "lvl": 5,
+        "cls": "Monk",
+        "clvl": 5,
+        "title": "Extra Attack + Stunning Strike",
+        "choices": [
+          "Extra Attack",
+          "Stunning Strike",
+          "Unarmoured Movement +"
+        ],
+        "pick": "Your power spike"
+      },
+      {
+        "lvl": 6,
+        "cls": "Monk",
+        "clvl": 6,
+        "title": "Ki-Empowered Strikes",
+        "choices": [
+          "Unarmed strikes count as magical",
+          "Wholeness of Body (self-heal)"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 7,
+        "cls": "Monk",
+        "clvl": 7,
+        "title": "Evasion",
+        "choices": [
+          "Evasion",
+          "Stillness of Mind"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 8,
+        "cls": "Monk",
+        "clvl": 8,
+        "title": "Ability Score Improvement",
+        "choices": [
+          "Feat / ASI"
+        ],
+        "pick": "DEX 18 → 20"
+      },
+      {
+        "lvl": 9,
+        "cls": "Monk",
+        "clvl": 9,
+        "title": "Unarmoured Movement +",
+        "choices": [
+          "Move along walls",
+          "Longer jumps and dashes"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 10,
+        "cls": "Monk",
+        "clvl": 10,
+        "title": "Purity of Body",
+        "choices": [
+          "Immunity to poison and disease"
+        ],
+        "pick": ""
+      },
+      {
+        "lvl": 11,
+        "cls": "Monk",
+        "clvl": 11,
+        "title": "Tranquility",
+        "choices": [
+          "Begin each day under Sanctuary"
+        ],
+        "pick": "Open Hand keystone"
+      },
+      {
+        "lvl": 12,
+        "cls": "Monk",
+        "clvl": 12,
+        "title": "Ability Score Improvement",
+        "choices": [
+          "Feat / ASI"
+        ],
+        "pick": "Alert — +5 initiative, act first"
+      }
+    ],
+    "spellbook": {
+      "always": [
+        "Flurry of Blows",
+        "Stunning Strike",
+        "Patient Defence",
+        "Step of the Wind",
+        "Topple",
+        "Push",
+        "Stagger",
+        "Wholeness of Body",
+        "Tranquility",
+        "Deflect Missiles",
+        "Evasion"
+      ],
+      "known": []
+    },
+    "smiteNote": "Monks cast almost nothing — your resource is Ki. Open with Stunning Strike, then Flurry the stunned target for guaranteed crits.",
+    "loadout": {
+      "mainhand": null,
+      "offhand": null,
+      "helmet": "mask-of-soul-perception",
+      "armour": "the-graceful-cloth",
+      "cloak": "cloak-of-protection",
+      "gloves": "gloves-of-soul-catching",
+      "boots": "disintegrating-night-walkers",
+      "amulet": "amulet-of-greater-health",
+      "ring1": "risky-ring",
+      "ring2": "ring-of-free-action"
+    },
+    "proficiencies": [
+      "Acrobatics",
+      "Perception",
+      "Stealth",
+      "Athletics"
+    ]
+  }
+]

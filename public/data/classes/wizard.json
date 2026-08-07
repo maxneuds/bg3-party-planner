@@ -1,0 +1,350 @@
+{
+  "name": "Wizard",
+  "hitDie": 6,
+  "savingThrows": [
+    "INT",
+    "WIS"
+  ],
+  "armourProficiencies": [],
+  "weaponProficiencies": [
+    "Daggers",
+    "Darts",
+    "Slings",
+    "Quarterstaffs",
+    "Light crossbows"
+  ],
+  "spellcasting": "INT",
+  "subclassLevel": 2,
+  "subclasses": [
+    "Abjuration",
+    "Conjuration",
+    "Divination",
+    "Enchantment",
+    "Evocation",
+    "Illusion",
+    "Necromancy",
+    "Transmutation",
+    "Bladesinging"
+  ],
+  "levels": {
+    "1": [
+      "Spellcasting (INT)",
+      "Arcane Recovery",
+      "Transcribe scrolls",
+      "3 cantrips",
+      "6 spells in book"
+    ],
+    "2": [
+      "School savant feature"
+    ],
+    "3": [
+      "2nd-level spells"
+    ],
+    "4": [
+      "FEAT",
+      "New cantrip"
+    ],
+    "5": [
+      "3rd-level spells"
+    ],
+    "6": [],
+    "7": [
+      "4th-level spells"
+    ],
+    "8": [
+      "FEAT"
+    ],
+    "9": [
+      "5th-level spells"
+    ],
+    "10": [
+      "New cantrip"
+    ],
+    "11": [
+      "6th-level spells"
+    ],
+    "12": [
+      "FEAT"
+    ]
+  },
+  "spells": {
+    "cantrips": [
+      "Acid Splash",
+      "Blade Ward",
+      "Bone Chill",
+      "Dancing Lights",
+      "Fire Bolt",
+      "Friends",
+      "Light",
+      "Mage Hand",
+      "Minor Illusion",
+      "Poison Spray",
+      "Ray of Frost",
+      "Shocking Grasp",
+      "True Strike"
+    ],
+    "unlocks": {
+      "1": [
+        "Burning Hands",
+        "Charm Person",
+        "Chromatic Orb",
+        "Colour Spray",
+        "Disguise Self",
+        "Expeditious Retreat",
+        "False Life",
+        "Feather Fall",
+        "Find Familiar",
+        "Fog Cloud",
+        "Grease",
+        "Ice Knife",
+        "Enhance Leap",
+        "Longstrider",
+        "Mage Armour",
+        "Magic Missile",
+        "Protection from Evil and Good",
+        "Ray of Sickness",
+        "Shield",
+        "Sleep",
+        "Tasha's Hideous Laughter",
+        "Thunderwave",
+        "Witch Bolt"
+      ],
+      "3": [
+        "Blindness",
+        "Blur",
+        "Cloud of Daggers",
+        "Crown of Madness",
+        "Darkness",
+        "Darkvision",
+        "Detect Thoughts",
+        "Flaming Sphere",
+        "Gust of Wind",
+        "Hold Person",
+        "Invisibility",
+        "Knock",
+        "Magic Weapon",
+        "Melf's Acid Arrow",
+        "Mirror Image",
+        "Misty Step",
+        "Phantasmal Force",
+        "Ray of Enfeeblement",
+        "Scorching Ray",
+        "See Invisibility",
+        "Shatter",
+        "Web"
+      ],
+      "5": [
+        "Animate Dead",
+        "Bestow Curse",
+        "Blink",
+        "Counterspell",
+        "Fear",
+        "Fireball",
+        "Fly",
+        "Gaseous Form",
+        "Glyph of Warding",
+        "Haste",
+        "Hypnotic Pattern",
+        "Lightning Bolt",
+        "Protection from Energy",
+        "Remove Curse",
+        "Sleet Storm",
+        "Slow",
+        "Stinking Cloud",
+        "Vampiric Touch"
+      ],
+      "7": [
+        "Banishment",
+        "Blight",
+        "Confusion",
+        "Conjure Minor Elementals",
+        "Dimension Door",
+        "Evard's Black Tentacles",
+        "Fire Shield",
+        "Greater Invisibility",
+        "Ice Storm",
+        "Otiluke's Resilient Sphere",
+        "Phantasmal Killer",
+        "Polymorph",
+        "Stoneskin",
+        "Wall of Fire"
+      ],
+      "9": [
+        "Cloudkill",
+        "Cone of Cold",
+        "Danse Macabre",
+        "Dominate Person",
+        "Hold Monster",
+        "Insect Plague",
+        "Planar Binding",
+        "Seeming",
+        "Telekinesis",
+        "Wall of Stone"
+      ],
+      "11": [
+        "Chain Lightning",
+        "Circle of Death",
+        "Create Undead",
+        "Disintegrate",
+        "Eyebite",
+        "Globe of Invulnerability",
+        "Otiluke's Freezing Sphere",
+        "Otto's Irresistible Dance",
+        "Sunbeam"
+      ]
+    },
+    "subclass": {}
+  },
+  "learning": {
+    "1": {
+      "cantrips": 3,
+      "spells": 6
+    },
+    "2": {
+      "spells": 2
+    },
+    "3": {
+      "spells": 2
+    },
+    "4": {
+      "cantrips": 1,
+      "spells": 2
+    },
+    "5": {
+      "spells": 2
+    },
+    "6": {
+      "spells": 2
+    },
+    "7": {
+      "spells": 2
+    },
+    "8": {
+      "spells": 2
+    },
+    "9": {
+      "spells": 2
+    },
+    "10": {
+      "cantrips": 1,
+      "spells": 2
+    },
+    "11": {
+      "spells": 2
+    },
+    "12": {
+      "spells": 2
+    }
+  },
+  "subclassFeatures": {
+    "Abjuration School": {
+      "2": [
+        "Abjuration Savant",
+        "Arcane Ward"
+      ],
+      "6": [
+        "Projected Ward"
+      ],
+      "10": [
+        "Improved Abjuration"
+      ]
+    },
+    "Bladesinging": {
+      "2": [
+        "Training in War and Song",
+        "Bladesong (3 uses)"
+      ],
+      "6": [
+        "Extra Attack"
+      ],
+      "10": [
+        "Song of Defence",
+        "Bladesong (4 uses)"
+      ]
+    },
+    "Conjuration School": {
+      "2": [
+        "Conjuration Savant",
+        "Minor Conjuration: Create Water"
+      ],
+      "6": [
+        "Benign Transposition"
+      ],
+      "10": [
+        "Focused Conjuration"
+      ]
+    },
+    "Divination School": {
+      "2": [
+        "Divination Savant",
+        "Portent"
+      ],
+      "6": [
+        "Expert Divination"
+      ],
+      "10": [
+        "Third Eye"
+      ]
+    },
+    "Enchantment School": {
+      "2": [
+        "Enchantment Savant",
+        "Hypnotic Gaze"
+      ],
+      "6": [
+        "Instinctive Charm"
+      ],
+      "10": [
+        "Split Enchantment"
+      ]
+    },
+    "Evocation School": {
+      "2": [
+        "Evocation Savant",
+        "Sculpt Spells"
+      ],
+      "6": [
+        "Potent Cantrip"
+      ],
+      "10": [
+        "Empowered Evocation"
+      ]
+    },
+    "Illusion School": {
+      "2": [
+        "Illusion Savant",
+        "Improved Minor Illusion"
+      ],
+      "6": [
+        "See Invisibility"
+      ],
+      "10": [
+        "Illusory Self"
+      ]
+    },
+    "Necromancy School": {
+      "2": [
+        "Necromancy Savant",
+        "Grim Harvest"
+      ],
+      "6": [
+        "Undead Thralls"
+      ],
+      "10": [
+        "Inured to Undeath"
+      ]
+    },
+    "Transmutation School": {
+      "2": [
+        "Transmutation Savant",
+        "Experimental Alchemy"
+      ],
+      "6": [
+        "Transmuter's Stone"
+      ],
+      "10": [
+        "Shapechanger"
+      ]
+    }
+  }
+}

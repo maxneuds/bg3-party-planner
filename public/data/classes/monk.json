@@ -1,0 +1,222 @@
+{
+  "name": "Monk",
+  "hitDie": 8,
+  "savingThrows": [
+    "STR",
+    "DEX"
+  ],
+  "armourProficiencies": [],
+  "weaponProficiencies": [
+    "Simple weapons",
+    "Shortswords"
+  ],
+  "spellcasting": null,
+  "subclassSpellcasting": {
+    "Way of the Four Elements": "WIS",
+    "Way of Shadow": "WIS"
+  },
+  "subclassLevel": 3,
+  "subclasses": [
+    "Way of the Open Hand",
+    "Way of Shadow",
+    "Way of the Four Elements",
+    "Way of the Drunken Master"
+  ],
+  "levels": {
+    "1": [
+      "Martial Arts (d4)",
+      "Unarmoured Defence (WIS)",
+      "Flurry of Blows",
+      "Ki points (2)"
+    ],
+    "2": [
+      "Patient Defence",
+      "Step of the Wind: Dash / Disengage",
+      "Unarmoured Movement (+3 m)"
+    ],
+    "3": [
+      "Deflect Missiles",
+      "Martial Arts d6"
+    ],
+    "4": [
+      "FEAT",
+      "Slow Fall"
+    ],
+    "5": [
+      "Extra Attack",
+      "Stunning Strike"
+    ],
+    "6": [
+      "Ki-Empowered Strikes",
+      "Unarmoured Movement +4.5 m"
+    ],
+    "7": [
+      "Evasion",
+      "Stillness of Mind"
+    ],
+    "8": [
+      "FEAT"
+    ],
+    "9": [
+      "Advanced Unarmoured Movement",
+      "Martial Arts d8"
+    ],
+    "10": [
+      "Purity of Body",
+      "Unarmoured Movement +6 m"
+    ],
+    "11": [],
+    "12": [
+      "FEAT"
+    ]
+  },
+  "spells": {
+    "cantrips": [],
+    "unlocks": {},
+    "subclass": {
+      "Way of Shadow": {
+        "3": [
+          "Shadow Arts: Darkness, Darkvision, Pass Without Trace, Silence (2 ki each)"
+        ]
+      },
+      "Way of the Four Elements": {
+        "3": [
+          "Choose 3 Elemental Disciplines (ki-fuelled spells)"
+        ],
+        "6": [
+          "1 more Discipline"
+        ],
+        "9": [
+          "1 more Discipline"
+        ],
+        "11": [
+          "1 more Discipline"
+        ]
+      }
+    }
+  },
+  "subclassPicks": {
+    "Way of the Four Elements": {
+      "3": [
+        {
+          "name": "Elemental Disciplines",
+          "count": 3,
+          "options": [
+            "Fangs of the Fire Snake",
+            "Fist of Four Thunders",
+            "Fist of Unbroken Air",
+            "Rush of the Gale Spirits",
+            "Shaping of the Ice",
+            "Sweeping Cinder Strike",
+            "Water Whip"
+          ]
+        }
+      ],
+      "6": [
+        {
+          "name": "Elemental Disciplines",
+          "count": 1,
+          "options": [
+            "Fangs of the Fire Snake",
+            "Fist of Four Thunders",
+            "Fist of Unbroken Air",
+            "Rush of the Gale Spirits",
+            "Shaping of the Ice",
+            "Sweeping Cinder Strike",
+            "Water Whip",
+            "Clench of the North Wind",
+            "Embrace of the Inferno",
+            "Gong of the Summit"
+          ]
+        }
+      ],
+      "9": [
+        {
+          "name": "Elemental Disciplines",
+          "count": 1,
+          "options": [
+            "Fangs of the Fire Snake",
+            "Fist of Four Thunders",
+            "Fist of Unbroken Air",
+            "Rush of the Gale Spirits",
+            "Shaping of the Ice",
+            "Sweeping Cinder Strike",
+            "Water Whip",
+            "Clench of the North Wind",
+            "Embrace of the Inferno",
+            "Gong of the Summit"
+          ]
+        }
+      ],
+      "11": [
+        {
+          "name": "Elemental Disciplines",
+          "count": 1,
+          "options": [
+            "Fangs of the Fire Snake",
+            "Fist of Four Thunders",
+            "Fist of Unbroken Air",
+            "Rush of the Gale Spirits",
+            "Shaping of the Ice",
+            "Sweeping Cinder Strike",
+            "Water Whip",
+            "Clench of the North Wind",
+            "Embrace of the Inferno",
+            "Gong of the Summit",
+            "Flames of the Phoenix",
+            "Mist Stance",
+            "Ride the Wind"
+          ]
+        }
+      ]
+    }
+  },
+  "subclassFeatures": {
+    "Way of the Open Hand": {
+      "3": [
+        "Open Hand Technique: Topple, Stagger, Push"
+      ],
+      "6": [
+        "Wholeness of Body",
+        "Manifestation of Body, Mind & Soul"
+      ],
+      "11": [
+        "Tranquility"
+      ]
+    },
+    "Way of Shadow": {
+      "3": [
+        "Shadow Arts (Pass Without Trace, Darkness, Darkvision, Silence)"
+      ],
+      "5": [
+        "Cloak of Shadows"
+      ],
+      "6": [
+        "Shadow Step"
+      ],
+      "11": [
+        "Shadow Strike"
+      ]
+    },
+    "Way of the Four Elements": {
+      "3": [
+        "Disciple of the Elements",
+        "Harmony of Fire and Water"
+      ]
+    },
+    "Way of the Drunken Master": {
+      "3": [
+        "Drunken Technique",
+        "Cheeky Tipple",
+        "Drunken Performance"
+      ],
+      "6": [
+        "Leap to Your Feet",
+        "Redirect Attack"
+      ],
+      "11": [
+        "Drunkard's Luck"
+      ]
+    }
+  }
+}

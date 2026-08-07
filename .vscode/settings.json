@@ -1,0 +1,10 @@
+{
+  // When the devcontainer forwards port 5173 (Vite), open it in VS Code's own
+  // embedded preview tab instead of prompting to launch a browser on the host.
+  "remote.portsAttributes": {
+    "5173": {
+      "label": "Vite Dev Server",
+      "onAutoForward": "openPreview"
+    }
+  }
+}

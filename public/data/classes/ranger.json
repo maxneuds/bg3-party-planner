@@ -1,0 +1,320 @@
+{
+  "name": "Ranger",
+  "hitDie": 10,
+  "savingThrows": [
+    "STR",
+    "DEX"
+  ],
+  "armourProficiencies": [
+    "Light armour",
+    "Medium armour",
+    "Shields"
+  ],
+  "weaponProficiencies": [
+    "Simple weapons",
+    "Martial weapons"
+  ],
+  "spellcasting": "WIS",
+  "subclassLevel": 3,
+  "fightingStyles": [
+    "Archery",
+    "Defence",
+    "Duelling",
+    "Two-Weapon Fighting"
+  ],
+  "subclasses": [
+    "Hunter",
+    "Beast Master",
+    "Gloom Stalker",
+    "Swarmkeeper"
+  ],
+  "levels": {
+    "1": [
+      "Favoured Enemy",
+      "Natural Explorer"
+    ],
+    "2": [
+      "Fighting Style",
+      "Spellcasting (WIS)"
+    ],
+    "3": [],
+    "4": [
+      "FEAT"
+    ],
+    "5": [
+      "Extra Attack",
+      "2nd-level spells"
+    ],
+    "6": [
+      "Additional Favoured Enemy",
+      "Additional Natural Explorer"
+    ],
+    "7": [],
+    "8": [
+      "FEAT",
+      "Land's Stride"
+    ],
+    "9": [
+      "3rd-level spells"
+    ],
+    "10": [
+      "Hide in Plain Sight",
+      "Additional Favoured Enemy",
+      "Additional Natural Explorer"
+    ],
+    "11": [],
+    "12": [
+      "FEAT"
+    ]
+  },
+  "spells": {
+    "cantrips": [],
+    "unlocks": {
+      "2": [
+        "Animal Friendship",
+        "Cure Wounds",
+        "Ensnaring Strike",
+        "Fog Cloud",
+        "Goodberry",
+        "Hail of Thorns",
+        "Hunter's Mark",
+        "Longstrider",
+        "Speak with Animals"
+      ],
+      "5": [
+        "Barkskin",
+        "Darkvision",
+        "Lesser Restoration",
+        "Pass Without Trace",
+        "Protection from Poison",
+        "Silence",
+        "Spike Growth"
+      ],
+      "9": [
+        "Conjure Barrage",
+        "Daylight",
+        "Lightning Arrow",
+        "Plant Growth",
+        "Protection from Energy"
+      ]
+    },
+    "subclass": {
+      "Gloom Stalker": {
+        "3": [
+          "Disguise Self (always prepared)"
+        ],
+        "5": [
+          "Misty Step (always prepared)"
+        ],
+        "9": [
+          "Fear (always prepared)"
+        ]
+      },
+      "Swarmkeeper": {
+        "3": [
+          "Faerie Fire, Mage Hand (always prepared)"
+        ],
+        "5": [
+          "Web (always prepared)"
+        ],
+        "9": [
+          "Gaseous Form (always prepared)"
+        ]
+      }
+    }
+  },
+  "learning": {
+    "2": {
+      "spells": 2
+    },
+    "3": {
+      "spells": 1
+    },
+    "5": {
+      "spells": 1
+    },
+    "7": {
+      "spells": 1
+    },
+    "9": {
+      "spells": 1
+    },
+    "11": {
+      "spells": 1
+    }
+  },
+  "picks": {
+    "1": [
+      {
+        "name": "Favoured Enemy",
+        "count": 1,
+        "options": [
+          "Bounty Hunter",
+          "Keeper of the Veil",
+          "Mage Breaker",
+          "Ranger Knight",
+          "Sanctified Stalker"
+        ]
+      },
+      {
+        "name": "Natural Explorer",
+        "count": 1,
+        "options": [
+          "Beast Tamer",
+          "Urban Tracker",
+          "Wasteland Wanderer: Cold",
+          "Wasteland Wanderer: Fire",
+          "Wasteland Wanderer: Poison"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "name": "Favoured Enemy",
+        "count": 1,
+        "options": [
+          "Bounty Hunter",
+          "Keeper of the Veil",
+          "Mage Breaker",
+          "Ranger Knight",
+          "Sanctified Stalker"
+        ]
+      },
+      {
+        "name": "Natural Explorer",
+        "count": 1,
+        "options": [
+          "Beast Tamer",
+          "Urban Tracker",
+          "Wasteland Wanderer: Cold",
+          "Wasteland Wanderer: Fire",
+          "Wasteland Wanderer: Poison"
+        ]
+      }
+    ],
+    "10": [
+      {
+        "name": "Favoured Enemy",
+        "count": 1,
+        "options": [
+          "Bounty Hunter",
+          "Keeper of the Veil",
+          "Mage Breaker",
+          "Ranger Knight",
+          "Sanctified Stalker"
+        ]
+      },
+      {
+        "name": "Natural Explorer",
+        "count": 1,
+        "options": [
+          "Beast Tamer",
+          "Urban Tracker",
+          "Wasteland Wanderer: Cold",
+          "Wasteland Wanderer: Fire",
+          "Wasteland Wanderer: Poison"
+        ]
+      }
+    ]
+  },
+  "subclassPicks": {
+    "Hunter": {
+      "3": [
+        {
+          "name": "Hunter’s Prey",
+          "count": 1,
+          "options": [
+            "Colossus Slayer",
+            "Giant Killer",
+            "Horde Breaker"
+          ]
+        }
+      ],
+      "7": [
+        {
+          "name": "Defensive Tactics",
+          "count": 1,
+          "options": [
+            "Escape the Horde",
+            "Multiattack Defence",
+            "Steel Will"
+          ]
+        }
+      ],
+      "11": [
+        {
+          "name": "Multiattack",
+          "count": 1,
+          "options": [
+            "Volley",
+            "Whirlwind Attack"
+          ]
+        }
+      ]
+    },
+    "Beast Master": {
+      "3": [
+        {
+          "name": "Ranger’s Companion",
+          "count": 1,
+          "options": [
+            "Bear",
+            "Boar",
+            "Dire Raven",
+            "Giant Spider",
+            "Wolf"
+          ]
+        }
+      ]
+    },
+    "Swarmkeeper": {
+      "3": [
+        {
+          "name": "Gathered Swarm",
+          "count": 1,
+          "options": [
+            "Bees",
+            "Jellyfish",
+            "Moths"
+          ]
+        }
+      ]
+    }
+  },
+  "subclassFeatures": {
+    "Gloom Stalker": {
+      "3": [
+        "Dread Ambusher",
+        "Umbral Shroud",
+        "Superior Darkvision",
+        "Disguise Self: Free once per long rest"
+      ],
+      "7": [
+        "Iron Mind"
+      ],
+      "11": [
+        "Stalker's Flurry"
+      ]
+    },
+    "Hunter": {},
+    "Beast Master": {
+      "7": [
+        "Exceptional Training (companion's attacks are magical)"
+      ],
+      "11": [
+        "Bestial Fury (companion attacks twice)"
+      ]
+    },
+    "Swarmkeeper": {
+      "3": [
+        "Gathered Swarm"
+      ],
+      "7": [
+        "Writhing Tide"
+      ],
+      "11": [
+        "Mighty Swarm"
+      ]
+    }
+  }
+}

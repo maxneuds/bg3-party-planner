@@ -1,0 +1,122 @@
+[
+  {
+    "slot": "Instrument",
+    "type": "instrument",
+    "id": "alfira-s-lute",
+    "name": "Alfira's Lute",
+    "rarity": "Uncommon Instrument",
+    "act": 1,
+    "effect": "A lute usable as a spellcasting focus for Bards.",
+    "location": "Emerald Grove",
+    "where": "Alfira's own lute — earned through her questline (Act 1).",
+    "link": "https://bg3.wiki/wiki/Alfira%27s_Lute"
+  },
+  {
+    "slot": "Instrument",
+    "type": "instrument",
+    "id": "battered-lute",
+    "name": "Battered Lute",
+    "rarity": "Uncommon Instrument",
+    "act": 1,
+    "effect": "A lute usable as a spellcasting focus for Bards.",
+    "location": "Various",
+    "where": "found in Act 1 — see the wiki link for the exact source.",
+    "link": "https://bg3.wiki/wiki/Battered_Lute"
+  },
+  {
+    "slot": "Instrument",
+    "type": "instrument",
+    "id": "dostrealt-s-piccolo",
+    "name": "Dostrealt's Piccolo",
+    "rarity": "Uncommon Instrument",
+    "act": 3,
+    "effect": "A piccolo usable as a spellcasting focus for Bards.",
+    "location": "Lower City",
+    "where": "found in Act 3 — see the wiki link for the exact source.",
+    "link": "https://bg3.wiki/wiki/Dostrealt%27s_Piccolo"
+  },
+  {
+    "slot": "Instrument",
+    "type": "instrument",
+    "id": "falataeric-cli-lyre",
+    "name": "Falataeric Cli Lyre",
+    "rarity": "Uncommon Instrument",
+    "act": 3,
+    "effect": "A lyre usable as a spellcasting focus for Bards.",
+    "location": "Lower City",
+    "where": "found in Act 3 — see the wiki link for the exact source.",
+    "link": "https://bg3.wiki/wiki/Falataeric_Cli_Lyre"
+  },
+  {
+    "slot": "Instrument",
+    "type": "instrument",
+    "id": "glimmergad-s-selgaunt-fiddle",
+    "name": "Glimmergad's Selgaunt Fiddle",
+    "rarity": "Uncommon Instrument",
+    "act": 3,
+    "effect": "A fiddle usable as a spellcasting focus for Bards.",
+    "location": "Lower City",
+    "where": "found in Act 3 — see the wiki link for the exact source.",
+    "link": "https://bg3.wiki/wiki/Glimmergad%27s_Selgaunt_Fiddle"
+  },
+  {
+    "slot": "Instrument",
+    "type": "instrument",
+    "id": "kiam-goda-s-kilat-drum",
+    "name": "Kiam Goda's Kilat Drum",
+    "rarity": "Uncommon Instrument",
+    "act": 3,
+    "effect": "A drum usable as a spellcasting focus for Bards.",
+    "location": "Lower City",
+    "where": "found in Act 3 — see the wiki link for the exact source.",
+    "link": "https://bg3.wiki/wiki/Kiam_Goda%27s_Kilat_Drum"
+  },
+  {
+    "slot": "Instrument",
+    "type": "instrument",
+    "id": "lihala-s-lute",
+    "name": "Lihala's Lute",
+    "rarity": "Uncommon Instrument",
+    "act": 3,
+    "effect": "A lute usable as a spellcasting focus for Bards.",
+    "location": "Lower City",
+    "where": "found in Act 3 — see the wiki link for the exact source.",
+    "link": "https://bg3.wiki/wiki/Lihala%27s_Lute"
+  },
+  {
+    "slot": "Instrument",
+    "type": "instrument",
+    "id": "lute-of-the-merryweather-bard",
+    "name": "Lute of the Merryweather Bard",
+    "rarity": "Uncommon Instrument",
+    "act": 3,
+    "effect": "A lute usable as a spellcasting focus for Bards.",
+    "location": "Rivington",
+    "where": "found in Act 3 — see the wiki link for the exact source.",
+    "link": "https://bg3.wiki/wiki/Lute_of_the_Merryweather_Bard"
+  },
+  {
+    "slot": "Instrument",
+    "type": "instrument",
+    "id": "spider-s-lyre",
+    "name": "Spider's Lyre",
+    "rarity": "Uncommon Instrument",
+    "act": 2,
+    "effect": "A lyre usable as a spellcasting focus for Bards.",
+    "location": "Shadow-Cursed Lands",
+    "where": "carried by Dolly Dolly Dolly's victims — see the wiki link (Act 2).",
+    "link": "https://bg3.wiki/wiki/Spider%27s_Lyre"
+  },
+  {
+    "slot": "Instrument",
+    "type": "instrument",
+    "id": "stolyarof-s-table-lute",
+    "name": "Stolyarof's Table Lute",
+    "rarity": "Uncommon Instrument",
+    "act": 3,
+    "effect": "A lute usable as a spellcasting focus for Bards.",
+    "location": "Lower City",
+    "where": "found in Act 3 — see the wiki link for the exact source.",
+    "link": "https://bg3.wiki/wiki/Stolyarof%27s_Table_Lute"
+  }
+]

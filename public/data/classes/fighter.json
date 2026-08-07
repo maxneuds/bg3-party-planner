@@ -1,0 +1,322 @@
+{
+  "name": "Fighter",
+  "hitDie": 10,
+  "savingThrows": [
+    "STR",
+    "CON"
+  ],
+  "armourProficiencies": [
+    "Light armour",
+    "Medium armour",
+    "Heavy armour",
+    "Shields"
+  ],
+  "weaponProficiencies": [
+    "Simple weapons",
+    "Martial weapons"
+  ],
+  "spellcasting": null,
+  "subclassSpellcasting": {
+    "Eldritch Knight": "INT",
+    "Arcane Archer": "INT"
+  },
+  "subclassLevel": 3,
+  "fightingStyles": [
+    "Archery",
+    "Defence",
+    "Duelling",
+    "Great Weapon Fighting",
+    "Protection",
+    "Two-Weapon Fighting"
+  ],
+  "subclasses": [
+    "Battle Master",
+    "Eldritch Knight",
+    "Champion",
+    "Arcane Archer"
+  ],
+  "levels": {
+    "1": [
+      "Fighting Style",
+      "Second Wind"
+    ],
+    "2": [
+      "Action Surge"
+    ],
+    "3": [],
+    "4": [
+      "FEAT"
+    ],
+    "5": [
+      "Extra Attack"
+    ],
+    "6": [
+      "FEAT"
+    ],
+    "7": [],
+    "8": [
+      "FEAT"
+    ],
+    "9": [
+      "Indomitable"
+    ],
+    "10": [],
+    "11": [
+      "Improved Extra Attack (3 attacks)"
+    ],
+    "12": [
+      "FEAT"
+    ]
+  },
+  "spells": {
+    "cantrips": [],
+    "unlocks": {},
+    "subclass": {
+      "Eldritch Knight": {
+        "3": [
+          "2 Wizard cantrips + 3 level 1 Wizard spells (2 from Abjuration/Evocation)"
+        ],
+        "4": [
+          "1 more Wizard spell"
+        ],
+        "7": [
+          "1 more Wizard spell",
+          "Level 2 spell slots"
+        ],
+        "8": [
+          "1 more Wizard spell"
+        ],
+        "10": [
+          "1 more Wizard cantrip + 1 more Wizard spell"
+        ],
+        "11": [
+          "1 more Wizard spell"
+        ]
+      }
+    }
+  },
+  "subclassLearning": {
+    "Eldritch Knight": {
+      "3": {
+        "cantrips": 2,
+        "spells": 3,
+        "note": "2 spells from Abjuration or Evocation + 1 from any school"
+      },
+      "4": {
+        "spells": 1
+      },
+      "7": {
+        "spells": 1,
+        "note": "Abjuration or Evocation only"
+      },
+      "8": {
+        "spells": 1
+      },
+      "10": {
+        "cantrips": 1,
+        "spells": 1,
+        "note": "Spell: Abjuration or Evocation only"
+      },
+      "11": {
+        "spells": 1
+      }
+    },
+    "Arcane Archer": {
+      "3": {
+        "cantrips": 1,
+        "cantripOptions": [
+          "Guidance",
+          "Light",
+          "True Strike"
+        ],
+        "note": "Also choose 3 Arcane Shots"
+      },
+      "10": {
+        "note": "Choose 1 additional Arcane Shot"
+      }
+    }
+  },
+  "subclassPicks": {
+    "Battle Master": {
+      "3": [
+        {
+          "name": "Manoeuvres",
+          "count": 3,
+          "options": [
+            "Commander’s Strike",
+            "Disarming Attack",
+            "Distracting Strike",
+            "Evasive Footwork",
+            "Feinting Attack",
+            "Goading Attack",
+            "Manoeuvring Attack",
+            "Menacing Attack",
+            "Precision Attack",
+            "Pushing Attack",
+            "Rally",
+            "Riposte",
+            "Sweeping Attack",
+            "Trip Attack"
+          ]
+        }
+      ],
+      "7": [
+        {
+          "name": "Manoeuvres",
+          "count": 2,
+          "options": [
+            "Commander’s Strike",
+            "Disarming Attack",
+            "Distracting Strike",
+            "Evasive Footwork",
+            "Feinting Attack",
+            "Goading Attack",
+            "Manoeuvring Attack",
+            "Menacing Attack",
+            "Precision Attack",
+            "Pushing Attack",
+            "Rally",
+            "Riposte",
+            "Sweeping Attack",
+            "Trip Attack"
+          ]
+        }
+      ],
+      "10": [
+        {
+          "name": "Manoeuvres",
+          "count": 2,
+          "options": [
+            "Commander’s Strike",
+            "Disarming Attack",
+            "Distracting Strike",
+            "Evasive Footwork",
+            "Feinting Attack",
+            "Goading Attack",
+            "Manoeuvring Attack",
+            "Menacing Attack",
+            "Precision Attack",
+            "Pushing Attack",
+            "Rally",
+            "Riposte",
+            "Sweeping Attack",
+            "Trip Attack"
+          ]
+        }
+      ]
+    },
+    "Arcane Archer": {
+      "3": [
+        {
+          "name": "Arcane Shots",
+          "count": 3,
+          "options": [
+            "Banishing Arrow",
+            "Beguiling Arrow",
+            "Bursting Arrow",
+            "Enfeebling Arrow",
+            "Grasping Arrow",
+            "Piercing Arrow",
+            "Seeking Arrow",
+            "Shadow Arrow"
+          ]
+        }
+      ],
+      "7": [
+        {
+          "name": "Arcane Shots",
+          "count": 1,
+          "options": [
+            "Banishing Arrow",
+            "Beguiling Arrow",
+            "Bursting Arrow",
+            "Enfeebling Arrow",
+            "Grasping Arrow",
+            "Piercing Arrow",
+            "Seeking Arrow",
+            "Shadow Arrow"
+          ]
+        }
+      ],
+      "10": [
+        {
+          "name": "Arcane Shots",
+          "count": 1,
+          "options": [
+            "Banishing Arrow",
+            "Beguiling Arrow",
+            "Bursting Arrow",
+            "Enfeebling Arrow",
+            "Grasping Arrow",
+            "Piercing Arrow",
+            "Seeking Arrow",
+            "Shadow Arrow"
+          ]
+        }
+      ]
+    },
+    "Champion": {
+      "10": [
+        {
+          "name": "Additional Fighting Style",
+          "count": 1,
+          "options": [
+            "Archery",
+            "Defence",
+            "Duelling",
+            "Great Weapon Fighting",
+            "Protection",
+            "Two-Weapon Fighting"
+          ]
+        }
+      ]
+    }
+  },
+  "subclassFeatures": {
+    "Battle Master": {
+      "3": [
+        "Combat Superiority: 4 Superiority Dice (d8)"
+      ],
+      "7": [
+        "Superiority Die +1 (5 total)"
+      ],
+      "10": [
+        "Improved Combat Superiority (d10)"
+      ]
+    },
+    "Arcane Archer": {
+      "3": [
+        "Arcane Shot",
+        "Arcane Arrows: 4 charges",
+        "Arcane Archer Lore (Arcana & Nature)"
+      ],
+      "7": [
+        "Curving Shot",
+        "Magic Arrow",
+        "Arcane Arrows: +3 (7 total)"
+      ],
+      "10": [
+        "Arcane Arrows: +3 (10 total)"
+      ]
+    },
+    "Eldritch Knight": {
+      "3": [
+        "Weapon Bond"
+      ],
+      "7": [
+        "War Magic"
+      ],
+      "10": [
+        "Eldritch Strike"
+      ]
+    },
+    "Champion": {
+      "3": [
+        "Improved Critical (crit on 19–20)"
+      ],
+      "7": [
+        "Remarkable Athlete: Proficiency & Jump"
+      ]
+    }
+  }
+}

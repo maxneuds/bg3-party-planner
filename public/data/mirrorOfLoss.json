@@ -1,0 +1,25 @@
+{
+  "link": "https://bg3.wiki/wiki/Mirror_of_Loss",
+  "location": "Cloister of Sombre Embrace (Act 3, Shadow-Cursed Lands crypt) — a second, cracked mirror sits in the Gauntlet of Shar (Act 2) but cannot be used.",
+  "unlock": "Pass a Religion (DC 20) or Arcana (DC 25) check to recognise its purpose — only one party member needs to succeed for the whole party to use it.",
+  "charisma": {
+    "label": "Patriar's Memory",
+    "amount": 1,
+    "ability": "CHA",
+    "description": "Offer up a memory to the mirror (no prayer needed). Each memory offered has roughly a 1-in-5 chance of surfacing the Patriar's Memory instead of a throwaway one — accept it for a permanent +1 Charisma. No curse, no downside beyond losing that memory slot."
+  },
+  "abilityBonus": {
+    "label": "Prayer to Shar",
+    "amount": 2,
+    "cap": 24,
+    "description": "After offering a memory or two, pass a DC 25 Religion check to pray to Shar (one attempt only, per character). Success guarantees your next offered memory unlocks a permanent +2 to one ability of your choice (max 24). Taking this bonus ends that character's use of the mirror — no more memories after it, so grab the Patriar's Memory first if you want both.",
+    "options": [
+      { "ability": "STR", "name": "General's Memory" },
+      { "ability": "DEX", "name": "Thief's Memory" },
+      { "ability": "CON", "name": "Barbarian's Memory" },
+      { "ability": "INT", "name": "Wizard's Memory" },
+      { "ability": "WIS", "name": "Mother-Superior's Memory" },
+      { "ability": "CHA", "name": "Bard's Memory" }
+    ]
+  }
+}

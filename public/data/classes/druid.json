@@ -1,0 +1,339 @@
+{
+  "name": "Druid",
+  "hitDie": 8,
+  "savingThrows": [
+    "INT",
+    "WIS"
+  ],
+  "armourProficiencies": [
+    "Light armour",
+    "Medium armour (non-metal)",
+    "Shields (non-metal)"
+  ],
+  "weaponProficiencies": [
+    "Clubs",
+    "Daggers",
+    "Darts",
+    "Javelins",
+    "Maces",
+    "Quarterstaffs",
+    "Scimitars",
+    "Sickles",
+    "Slings",
+    "Spears"
+  ],
+  "spellcasting": "WIS",
+  "subclassLevel": 2,
+  "subclasses": [
+    "Circle of the Land",
+    "Circle of the Moon",
+    "Circle of the Spores",
+    "Circle of the Stars"
+  ],
+  "levels": {
+    "1": [
+      "Spellcasting (WIS)",
+      "2 cantrips"
+    ],
+    "2": [
+      "Wild Shape (2 charges)"
+    ],
+    "3": [
+      "2nd-level spells"
+    ],
+    "4": [
+      "FEAT",
+      "New cantrip",
+      "Wild Shape Improvement"
+    ],
+    "5": [
+      "3rd-level spells",
+      "Wild Strike"
+    ],
+    "6": [],
+    "7": [
+      "4th-level spells"
+    ],
+    "8": [
+      "FEAT",
+      "Wild Shape Improvement"
+    ],
+    "9": [
+      "5th-level spells"
+    ],
+    "10": [
+      "Improved Wild Strike",
+      "New cantrip"
+    ],
+    "11": [
+      "6th-level spells"
+    ],
+    "12": [
+      "FEAT",
+      "Wild Shape Improvement"
+    ]
+  },
+  "spells": {
+    "cantrips": [
+      "Guidance",
+      "Poison Spray",
+      "Produce Flame",
+      "Resistance",
+      "Shillelagh",
+      "Thorn Whip"
+    ],
+    "unlocks": {
+      "1": [
+        "Animal Friendship",
+        "Charm Person",
+        "Create or Destroy Water",
+        "Cure Wounds",
+        "Enhance Leap",
+        "Entangle",
+        "Faerie Fire",
+        "Fog Cloud",
+        "Goodberry",
+        "Healing Word",
+        "Ice Knife",
+        "Longstrider",
+        "Speak with Animals",
+        "Thunderwave"
+      ],
+      "3": [
+        "Barkskin",
+        "Darkvision",
+        "Enhance Ability",
+        "Flame Blade",
+        "Flaming Sphere",
+        "Gust of Wind",
+        "Heat Metal",
+        "Hold Person",
+        "Lesser Restoration",
+        "Moonbeam",
+        "Pass Without Trace",
+        "Protection from Poison",
+        "Spike Growth"
+      ],
+      "5": [
+        "Call Lightning",
+        "Daylight",
+        "Plant Growth",
+        "Protection from Energy",
+        "Sleet Storm"
+      ],
+      "7": [
+        "Blight",
+        "Confusion",
+        "Conjure Minor Elementals",
+        "Conjure Woodland Beings",
+        "Dominate Beast",
+        "Freedom of Movement",
+        "Grasping Vine",
+        "Ice Storm",
+        "Polymorph",
+        "Stoneskin",
+        "Wall of Fire"
+      ],
+      "9": [
+        "Cloudkill",
+        "Conjure Elemental",
+        "Contagion",
+        "Insect Plague",
+        "Mass Cure Wounds",
+        "Planar Binding",
+        "Wall of Stone"
+      ],
+      "11": [
+        "Heal",
+        "Heroes' Feast",
+        "Sunbeam",
+        "Wall of Thorns"
+      ]
+    },
+    "subclass": {
+      "Circle of the Land": {
+        "3": [
+          "2 Circle Spells from chosen land terrain"
+        ],
+        "5": [
+          "2 Circle Spells from chosen land terrain"
+        ],
+        "7": [
+          "2 Circle Spells from chosen land terrain"
+        ],
+        "9": [
+          "2 Circle Spells from chosen land terrain"
+        ]
+      },
+      "Circle of the Spores": {
+        "2": [
+          "Bone Chill"
+        ],
+        "3": [
+          "Blindness"
+        ],
+        "5": [
+          "Animate Dead",
+          "Gaseous Form"
+        ],
+        "7": [
+          "Blight",
+          "Confusion"
+        ],
+        "9": [
+          "Cloudkill",
+          "Contagion"
+        ]
+      },
+      "Circle of the Stars": {
+        "2": [
+          "Guiding Bolt (always prepared)"
+        ]
+      }
+    }
+  },
+  "learning": {
+    "1": {
+      "cantrips": 2
+    },
+    "4": {
+      "cantrips": 1
+    },
+    "10": {
+      "cantrips": 1
+    }
+  },
+  "subclassPicks": {
+    "Circle of the Land": {
+      "3": [
+        {
+          "name": "Circle Spells",
+          "count": 1,
+          "options": [
+            "Arctic",
+            "Coast",
+            "Desert",
+            "Forest",
+            "Grassland",
+            "Mountain",
+            "Swamp",
+            "Underdark"
+          ]
+        }
+      ],
+      "5": [
+        {
+          "name": "Circle Spells",
+          "count": 1,
+          "options": [
+            "Arctic",
+            "Coast",
+            "Desert",
+            "Forest",
+            "Grassland",
+            "Mountain",
+            "Swamp",
+            "Underdark"
+          ]
+        }
+      ],
+      "7": [
+        {
+          "name": "Circle Spells",
+          "count": 1,
+          "options": [
+            "Arctic",
+            "Coast",
+            "Desert",
+            "Forest",
+            "Grassland",
+            "Mountain",
+            "Swamp",
+            "Underdark"
+          ]
+        }
+      ],
+      "9": [
+        {
+          "name": "Circle Spells",
+          "count": 1,
+          "options": [
+            "Arctic",
+            "Coast",
+            "Desert",
+            "Forest",
+            "Grassland",
+            "Mountain",
+            "Swamp",
+            "Underdark"
+          ]
+        }
+      ]
+    }
+  },
+  "subclassFeatures": {
+    "Circle of the Land": {
+      "2": [
+        "Natural Recovery"
+      ],
+      "6": [
+        "Land's Stride: Difficult Terrain"
+      ],
+      "10": [
+        "Nature's Ward"
+      ]
+    },
+    "Circle of the Moon": {
+      "2": [
+        "Combat Wild Shape",
+        "Wild Shape: Bear"
+      ],
+      "6": [
+        "Primal Strike",
+        "Improved Wild Shapes"
+      ],
+      "10": [
+        "Wild Shape: Elemental Myrmidons"
+      ]
+    },
+    "Circle of the Spores": {
+      "2": [
+        "Halo of Spores",
+        "Symbiotic Entity"
+      ],
+      "6": [
+        "Fungal Infestation"
+      ],
+      "10": [
+        "Spreading Spores"
+      ]
+    },
+    "Circle of the Stars": {
+      "2": [
+        "Starry Form",
+        "Star Map"
+      ],
+      "6": [
+        "Cosmic Omen"
+      ],
+      "10": [
+        "Twinkling Constellations"
+      ]
+    }
+  },
+  "subclassLearning": {
+    "Circle of the Land": {
+      "2": {
+        "cantrips": 1,
+        "cantripOptions": [
+          "Guidance",
+          "Poison Spray",
+          "Produce Flame",
+          "Resistance",
+          "Shillelagh",
+          "Thorn Whip"
+        ]
+      }
+    }
+  }
+}

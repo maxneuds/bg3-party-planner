@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // Nothing here launches a browser for you — that was unreliable in this devcontainer
+      // (it kept forwarding "open" to your local machine, popping real Chrome/Firefox windows).
+      // Just run the "vite: dev" task instead (Tasks: Run Task), then view the app via the
+      // Ports panel → right-click 5173 → "Preview in Editor" (or open it manually).
+      //
+      // Once the dev server is running in a terminal, launch real Chrome yourself with
+      // --remote-debugging-port=9222 and use this config to attach breakpoints to it.
+      "name": "Attach to running Chrome",
+      "type": "chrome",
+      "request": "attach",
+      "port": 9222,
+      "url": "http://localhost:5173/*",
+      "webRoot": "${workspaceFolder}",
+      "sourceMaps": true,
+      "skipFiles": ["<node_internals>/**", "**/node_modules/**"]
+    },
+    {
+      // Debug the app running on a real phone, with breakpoints in your .tsx.
+      // First:  adb forward tcp:9222 localabstract:chrome_devtools_remote
+      "name": "Attach to Android WebView",
+      "type": "chrome",
+      "request": "attach",
+      "port": 9222,
+      "webRoot": "${workspaceFolder}",
+      "sourceMaps": true,
+      "sourceMapPathOverrides": { "/@fs/*": "/*" },
+      "skipFiles": ["<node_internals>/**", "**/node_modules/**"]
+    },
+    {
+      // Step through vite.config.ts / any node script.
+      "name": "Node: vite build",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "build"],
+      "skipFiles": ["<node_internals>/**"],
+      "console": "integratedTerminal"
+    }
+  ],
+  "compounds": []
+}

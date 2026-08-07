@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      // Just starts the dev server. Nothing else opens a browser — run this via
+      // "Tasks: Run Task" (or the play button below) and, if the devcontainer's
+      // port-forward preview doesn't pop up on its own, open localhost:5173 yourself
+      // from the Ports panel ("Preview in Editor") or your browser of choice.
+      "label": "vite: dev",
+      "type": "shell",
+      "command": "npm run dev",
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "typecheck",
+      "type": "shell",
+      "command": "npm run typecheck",
+      "problemMatcher": ["$tsc"],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      // Dev server with a log file an agent (or you) can read back.
+      "label": "vite: dev + log",
+      "type": "shell",
+      "command": "mkdir -p .logs && npm run dev 2>&1 | tee .logs/dev.log",
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    }
+  ]
+}

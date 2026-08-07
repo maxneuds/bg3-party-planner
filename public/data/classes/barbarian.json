@@ -1,0 +1,161 @@
+{
+  "name": "Barbarian",
+  "hitDie": 12,
+  "savingThrows": [
+    "STR",
+    "CON"
+  ],
+  "armourProficiencies": [
+    "Light armour",
+    "Medium armour",
+    "Shields"
+  ],
+  "weaponProficiencies": [
+    "Simple weapons",
+    "Martial weapons"
+  ],
+  "spellcasting": null,
+  "subclassLevel": 3,
+  "subclasses": [
+    "Berserker",
+    "Wildheart",
+    "Wild Magic",
+    "Giant"
+  ],
+  "levels": {
+    "1": [
+      "Rage (2 charges)",
+      "Unarmoured Defence (CON)"
+    ],
+    "2": [
+      "Reckless Attack",
+      "Danger Sense"
+    ],
+    "3": [
+      "Rage charge +1"
+    ],
+    "4": [
+      "FEAT"
+    ],
+    "5": [
+      "Extra Attack",
+      "Fast Movement (+3 m)"
+    ],
+    "6": [
+      "Rage charge +1"
+    ],
+    "7": [
+      "Feral Instinct (+3 Initiative)"
+    ],
+    "8": [
+      "FEAT"
+    ],
+    "9": [
+      "Brutal Critical (+1 damage die)",
+      "Rage damage +3"
+    ],
+    "10": [],
+    "11": [
+      "Relentless Rage"
+    ],
+    "12": [
+      "FEAT",
+      "Rage charge +1"
+    ]
+  },
+  "spells": {
+    "cantrips": [],
+    "unlocks": {},
+    "subclass": {}
+  },
+  "subclassPicks": {
+    "Wildheart": {
+      "3": [
+        {
+          "name": "Bestial Heart",
+          "count": 1,
+          "options": [
+            "Bear Heart",
+            "Eagle Heart",
+            "Elk Heart",
+            "Tiger Heart",
+            "Wolf Heart"
+          ]
+        }
+      ],
+      "6": [
+        {
+          "name": "Animal Aspect",
+          "count": 1,
+          "options": [
+            "Bear",
+            "Chimpanzee",
+            "Crocodile",
+            "Eagle",
+            "Elk",
+            "Honey Badger",
+            "Stallion",
+            "Tiger",
+            "Wolf",
+            "Wolverine"
+          ]
+        }
+      ],
+      "10": [
+        {
+          "name": "Animal Aspect",
+          "count": 1,
+          "options": [
+            "Bear",
+            "Chimpanzee",
+            "Crocodile",
+            "Eagle",
+            "Elk",
+            "Honey Badger",
+            "Stallion",
+            "Tiger",
+            "Wolf",
+            "Wolverine"
+          ]
+        }
+      ]
+    }
+  },
+  "subclassFeatures": {
+    "Berserker": {
+      "3": [
+        "Frenzy: Frenzied Strike & Enraged Throw"
+      ],
+      "6": [
+        "Mindless Rage"
+      ],
+      "10": [
+        "Intimidating Presence"
+      ]
+    },
+    "Wild Magic": {
+      "3": [
+        "Wild Magic Surge"
+      ],
+      "6": [
+        "Bolstering Magic"
+      ],
+      "10": [
+        "Unstable Backlash"
+      ]
+    },
+    "Giant": {
+      "3": [
+        "Giant's Rage",
+        "Giant's Havoc: Crushing Throw"
+      ],
+      "6": [
+        "Elemental Cleaver",
+        "Boot of the Giants"
+      ],
+      "10": [
+        "Mighty Impel"
+      ]
+    }
+  }
+}

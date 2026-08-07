@@ -1,0 +1,322 @@
+{
+  "name": "Bard",
+  "hitDie": 8,
+  "savingThrows": [
+    "DEX",
+    "CHA"
+  ],
+  "armourProficiencies": [
+    "Light armour"
+  ],
+  "weaponProficiencies": [
+    "Simple weapons",
+    "Hand crossbows",
+    "Longswords",
+    "Rapiers",
+    "Shortswords"
+  ],
+  "spellcasting": "CHA",
+  "subclassLevel": 3,
+  "subclasses": [
+    "College of Lore",
+    "College of Valour",
+    "College of Swords",
+    "College of Glamour"
+  ],
+  "levels": {
+    "1": [
+      "Bardic Inspiration (d6)",
+      "Spellcasting (CHA)",
+      "2 cantrips",
+      "4 spells known"
+    ],
+    "2": [
+      "Jack of All Trades",
+      "Song of Rest"
+    ],
+    "3": [
+      "Expertise (2 skills)",
+      "2nd-level spells"
+    ],
+    "4": [
+      "FEAT",
+      "New cantrip"
+    ],
+    "5": [
+      "Font of Inspiration",
+      "Bardic Inspiration d8",
+      "3rd-level spells"
+    ],
+    "6": [
+      "Countercharm"
+    ],
+    "7": [
+      "4th-level spells"
+    ],
+    "8": [
+      "FEAT"
+    ],
+    "9": [
+      "5th-level spells"
+    ],
+    "10": [
+      "Expertise (2 skills)",
+      "Bardic Inspiration d10",
+      "Magical Secrets (2 spells)",
+      "New cantrip"
+    ],
+    "11": [
+      "6th-level spells"
+    ],
+    "12": [
+      "FEAT"
+    ]
+  },
+  "spells": {
+    "cantrips": [
+      "Blade Ward",
+      "Dancing Lights",
+      "Friends",
+      "Light",
+      "Mage Hand",
+      "Minor Illusion",
+      "True Strike",
+      "Vicious Mockery"
+    ],
+    "unlocks": {
+      "1": [
+        "Animal Friendship",
+        "Bane",
+        "Charm Person",
+        "Cure Wounds",
+        "Disguise Self",
+        "Dissonant Whispers",
+        "Faerie Fire",
+        "Feather Fall",
+        "Healing Word",
+        "Heroism",
+        "Longstrider",
+        "Sleep",
+        "Speak with Animals",
+        "Tasha's Hideous Laughter",
+        "Thunderwave"
+      ],
+      "3": [
+        "Blindness",
+        "Calm Emotions",
+        "Cloud of Daggers",
+        "Crown of Madness",
+        "Detect Thoughts",
+        "Enhance Ability",
+        "Enthrall",
+        "Heat Metal",
+        "Hold Person",
+        "Invisibility",
+        "Knock",
+        "Lesser Restoration",
+        "Phantasmal Force",
+        "See Invisibility",
+        "Shatter",
+        "Silence"
+      ],
+      "5": [
+        "Bestow Curse",
+        "Fear",
+        "Glyph of Warding",
+        "Hypnotic Pattern",
+        "Plant Growth",
+        "Speak with Dead",
+        "Stinking Cloud"
+      ],
+      "7": [
+        "Confusion",
+        "Dimension Door",
+        "Freedom of Movement",
+        "Greater Invisibility",
+        "Polymorph"
+      ],
+      "9": [
+        "Dominate Person",
+        "Greater Restoration",
+        "Hold Monster",
+        "Mass Cure Wounds",
+        "Seeming"
+      ],
+      "11": [
+        "Eyebite",
+        "Otto's Irresistible Dance"
+      ]
+    },
+    "subclass": {
+      "College of Lore": {
+        "6": [
+          "Magical Secrets: 2 spells from any class list (up to 3rd level)"
+        ]
+      },
+      "College of Glamour": {
+        "3": [
+          "Mantle of Inspiration"
+        ],
+        "6": [
+          "Command (free cast each turn via Mantle of Majesty)"
+        ]
+      }
+    }
+  },
+  "learning": {
+    "1": {
+      "cantrips": 2,
+      "spells": 4
+    },
+    "2": {
+      "spells": 1
+    },
+    "3": {
+      "spells": 1
+    },
+    "4": {
+      "cantrips": 1,
+      "spells": 1
+    },
+    "5": {
+      "spells": 1
+    },
+    "6": {
+      "spells": 1
+    },
+    "7": {
+      "spells": 1
+    },
+    "8": {
+      "spells": 1
+    },
+    "9": {
+      "spells": 1
+    },
+    "10": {
+      "cantrips": 1,
+      "spells": 3,
+      "note": "1 Bard spell + Magical Secrets: 2 spells from any class list (type them below)"
+    },
+    "11": {
+      "spells": 1
+    },
+    "12": {
+      "spells": 1
+    }
+  },
+  "picks": {
+    "3": [
+      {
+        "name": "Expertise",
+        "count": 2,
+        "options": [
+          "Acrobatics",
+          "Animal Handling",
+          "Arcana",
+          "Athletics",
+          "Deception",
+          "History",
+          "Insight",
+          "Intimidation",
+          "Investigation",
+          "Medicine",
+          "Nature",
+          "Perception",
+          "Performance",
+          "Persuasion",
+          "Religion",
+          "Sleight of Hand",
+          "Stealth",
+          "Survival"
+        ]
+      }
+    ],
+    "10": [
+      {
+        "name": "Expertise",
+        "count": 2,
+        "options": [
+          "Acrobatics",
+          "Animal Handling",
+          "Arcana",
+          "Athletics",
+          "Deception",
+          "History",
+          "Insight",
+          "Intimidation",
+          "Investigation",
+          "Medicine",
+          "Nature",
+          "Perception",
+          "Performance",
+          "Persuasion",
+          "Religion",
+          "Sleight of Hand",
+          "Stealth",
+          "Survival"
+        ]
+      }
+    ]
+  },
+  "subclassPicks": {
+    "College of Swords": {
+      "3": [
+        {
+          "name": "Fighting Style",
+          "count": 1,
+          "options": [
+            "Duelling",
+            "Two-Weapon Fighting"
+          ]
+        }
+      ]
+    }
+  },
+  "subclassFeatures": {
+    "College of Lore": {
+      "3": [
+        "Cutting Words",
+        "Bonus Skill Proficiencies (3 skills)"
+      ],
+      "6": [
+        "Additional Magical Secrets"
+      ]
+    },
+    "College of Valour": {
+      "3": [
+        "Combat Inspiration",
+        "Proficiency: medium armour, shields, martial weapons"
+      ],
+      "6": [
+        "Extra Attack"
+      ]
+    },
+    "College of Swords": {
+      "3": [
+        "Blade Flourish",
+        "Proficiency: medium armour, scimitars"
+      ],
+      "6": [
+        "Extra Attack"
+      ]
+    },
+    "College of Glamour": {
+      "3": [
+        "Mantle of Inspiration",
+        "Enthralling Performance"
+      ],
+      "6": [
+        "Mantle of Majesty"
+      ]
+    }
+  },
+  "subclassLearning": {
+    "College of Lore": {
+      "6": {
+        "spells": 2,
+        "note": "Magical Secrets: choose 2 spells from any class list"
+      }
+    }
+  }
+}

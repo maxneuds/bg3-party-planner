@@ -1,0 +1,341 @@
+{
+  "name": "Sorcerer",
+  "hitDie": 6,
+  "savingThrows": [
+    "CON",
+    "CHA"
+  ],
+  "armourProficiencies": [],
+  "weaponProficiencies": [
+    "Daggers",
+    "Darts",
+    "Slings",
+    "Quarterstaffs",
+    "Light crossbows"
+  ],
+  "spellcasting": "CHA",
+  "subclassLevel": 1,
+  "subclasses": [
+    "Draconic Bloodline",
+    "Wild Magic",
+    "Storm Sorcery",
+    "Shadow Magic"
+  ],
+  "levels": {
+    "1": [
+      "Spellcasting (CHA)",
+      "4 cantrips"
+    ],
+    "2": [
+      "Metamagic (choose 2)",
+      "Create Spell Slot",
+      "Create Sorcery Points"
+    ],
+    "3": [
+      "Metamagic (choose 1)",
+      "2nd-level spells"
+    ],
+    "4": [
+      "FEAT",
+      "New cantrip"
+    ],
+    "5": [
+      "3rd-level spells"
+    ],
+    "6": [],
+    "7": [
+      "4th-level spells"
+    ],
+    "8": [
+      "FEAT"
+    ],
+    "9": [
+      "5th-level spells"
+    ],
+    "10": [
+      "Metamagic (choose 1)",
+      "New cantrip"
+    ],
+    "11": [
+      "6th-level spells"
+    ],
+    "12": [
+      "FEAT"
+    ]
+  },
+  "spells": {
+    "cantrips": [
+      "Acid Splash",
+      "Blade Ward",
+      "Bone Chill",
+      "Dancing Lights",
+      "Fire Bolt",
+      "Friends",
+      "Light",
+      "Mage Hand",
+      "Minor Illusion",
+      "Poison Spray",
+      "Ray of Frost",
+      "Shocking Grasp",
+      "True Strike"
+    ],
+    "unlocks": {
+      "1": [
+        "Burning Hands",
+        "Charm Person",
+        "Chromatic Orb",
+        "Colour Spray",
+        "Disguise Self",
+        "Expeditious Retreat",
+        "False Life",
+        "Feather Fall",
+        "Fog Cloud",
+        "Enhance Leap",
+        "Ice Knife",
+        "Mage Armour",
+        "Magic Missile",
+        "Ray of Sickness",
+        "Shield",
+        "Sleep",
+        "Thunderwave",
+        "Witch Bolt"
+      ],
+      "3": [
+        "Blindness",
+        "Blur",
+        "Cloud of Daggers",
+        "Crown of Madness",
+        "Darkness",
+        "Darkvision",
+        "Detect Thoughts",
+        "Enhance Ability",
+        "Gust of Wind",
+        "Hold Person",
+        "Invisibility",
+        "Knock",
+        "Mirror Image",
+        "Misty Step",
+        "Phantasmal Force",
+        "Scorching Ray",
+        "See Invisibility",
+        "Shatter",
+        "Web"
+      ],
+      "5": [
+        "Blink",
+        "Counterspell",
+        "Daylight",
+        "Fear",
+        "Fireball",
+        "Fly",
+        "Gaseous Form",
+        "Haste",
+        "Hypnotic Pattern",
+        "Lightning Bolt",
+        "Protection from Energy",
+        "Sleet Storm",
+        "Slow",
+        "Stinking Cloud"
+      ],
+      "7": [
+        "Banishment",
+        "Blight",
+        "Confusion",
+        "Dimension Door",
+        "Dominate Beast",
+        "Greater Invisibility",
+        "Ice Storm",
+        "Polymorph",
+        "Stoneskin",
+        "Wall of Fire"
+      ],
+      "9": [
+        "Cloudkill",
+        "Cone of Cold",
+        "Dominate Person",
+        "Hold Monster",
+        "Insect Plague",
+        "Seeming",
+        "Telekinesis",
+        "Wall of Stone"
+      ],
+      "11": [
+        "Chain Lightning",
+        "Circle of Death",
+        "Disintegrate",
+        "Eyebite",
+        "Globe of Invulnerability",
+        "Otiluke's Freezing Sphere",
+        "Sunbeam"
+      ]
+    },
+    "subclass": {
+      "Draconic Bloodline": {
+        "1": [
+          "Ancestry spell: Burning Hands (Red/Gold/Brass), Grease (Black/Copper), Witch Bolt (Blue/Bronze), Ray of Sickness (Green), Armour of Agathys (White/Silver)"
+        ]
+      },
+      "Shadow Magic": {
+        "3": [
+          "Darkness (cast with 2 sorcery points via Eyes of the Dark)"
+        ]
+      }
+    }
+  },
+  "learning": {
+    "1": {
+      "cantrips": 4,
+      "spells": 2
+    },
+    "2": {
+      "spells": 1
+    },
+    "3": {
+      "spells": 1
+    },
+    "4": {
+      "cantrips": 1,
+      "spells": 1
+    },
+    "5": {
+      "spells": 1
+    },
+    "6": {
+      "spells": 1
+    },
+    "7": {
+      "spells": 1
+    },
+    "8": {
+      "spells": 1
+    },
+    "9": {
+      "spells": 1
+    },
+    "10": {
+      "cantrips": 1,
+      "spells": 1
+    },
+    "11": {
+      "spells": 1
+    },
+    "12": {
+      "spells": 1
+    }
+  },
+  "picks": {
+    "2": [
+      {
+        "name": "Metamagic",
+        "count": 2,
+        "options": [
+          "Careful Spell",
+          "Distant Spell",
+          "Extended Spell",
+          "Heightened Spell",
+          "Quickened Spell",
+          "Subtle Spell",
+          "Twinned Spell"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "name": "Metamagic",
+        "count": 1,
+        "options": [
+          "Careful Spell",
+          "Distant Spell",
+          "Extended Spell",
+          "Heightened Spell",
+          "Quickened Spell",
+          "Subtle Spell",
+          "Twinned Spell"
+        ]
+      }
+    ],
+    "10": [
+      {
+        "name": "Metamagic",
+        "count": 1,
+        "options": [
+          "Careful Spell",
+          "Distant Spell",
+          "Extended Spell",
+          "Heightened Spell",
+          "Quickened Spell",
+          "Subtle Spell",
+          "Twinned Spell"
+        ]
+      }
+    ]
+  },
+  "subclassFeatures": {
+    "Draconic Bloodline": {
+      "1": [
+        "Draconic Resilience (+1 HP per level, 13 base AC)"
+      ],
+      "6": [
+        "Elemental Affinity: Damage & Resistance"
+      ],
+      "11": [
+        "Dragon Wings: Fly"
+      ]
+    },
+    "Wild Magic": {
+      "1": [
+        "Wild Magic Surge",
+        "Tides of Chaos"
+      ],
+      "6": [
+        "Bend Luck"
+      ],
+      "11": [
+        "Controlled Chaos"
+      ]
+    },
+    "Storm Sorcery": {
+      "1": [
+        "Tempestuous Magic"
+      ],
+      "6": [
+        "Heart of the Storm",
+        "Storm Guide"
+      ]
+    },
+    "Shadow Magic": {
+      "1": [
+        "Eyes of the Dark (Superior Darkvision, Darkness)",
+        "Strength of the Grave"
+      ],
+      "6": [
+        "Hound of Ill Omen"
+      ],
+      "11": [
+        "Shadow Walk"
+      ]
+    }
+  },
+  "subclassPicks": {
+    "Draconic Bloodline": {
+      "1": [
+        {
+          "name": "Draconic Ancestry",
+          "count": 1,
+          "options": [
+            "Black (Acid)",
+            "Blue (Lightning)",
+            "Brass (Fire)",
+            "Bronze (Lightning)",
+            "Copper (Acid)",
+            "Gold (Fire)",
+            "Green (Poison)",
+            "Red (Fire)",
+            "Silver (Cold)",
+            "White (Cold)"
+          ]
+        }
+      ]
+    }
+  }
+}

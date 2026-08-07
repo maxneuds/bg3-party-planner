@@ -1,0 +1,26 @@
+[
+  {
+    "slot": "Light",
+    "type": "light",
+    "id": "moonlantern",
+    "name": "Moonlantern",
+    "rarity": "Rare Light Source",
+    "act": 2,
+    "effect": "Holds a trapped pixie whose light wards off the shadow curse itself.",
+    "location": "Shadow-Cursed Lands",
+    "where": "recovered from Kar'niss the drider — or the Last Light questline (Act 2).",
+    "link": "https://bg3.wiki/wiki/Moonlantern"
+  },
+  {
+    "slot": "Light",
+    "type": "light",
+    "id": "torch-of-revocation",
+    "name": "Torch of Revocation",
+    "rarity": "Rare Light Source",
+    "act": 3,
+    "effect": "Torch that deals bonus Necrotic damage on hit.",
+    "location": "Lower City",
+    "where": "found at Philgrave's Mansion, carried by Mystic Carrion (Act 3).",
+    "link": "https://bg3.wiki/wiki/Torch_of_Revocation"
+  }
+]
